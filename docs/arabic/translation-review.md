@@ -1,6 +1,6 @@
 # Translation review · AIS Parent Hub
 
-465 strings · 0 missing Arabic
+426 strings · 0 missing Arabic
 
 Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 
@@ -108,7 +108,6 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | `schedule.title` | Class timetables | الجداول الدراسية |
 | `schedule.sub` | Grades 9 to 12 · boys campus · in effect from Sunday 27 September 2026 | الصفوف من 9 إلى 12 · مقر البنين · يُعمل بها اعتباراً من الأحد 27 سبتمبر 2026 |
 | `schedule.note` | The week runs Sunday to Thursday. Homeroom is at 6:30 AM, periods 1 to 8 run from 6:45 AM to 12:35 PM with break from 9:25 to 9:55, and Salah is from 12:35 to 1:05 PM. Tap your child’s class to open their timetable. | أسبوع الدراسة من الأحد إلى الخميس. حصة الريادة في 6:30 صباحاً، والحصص من 1 إلى 8 من 6:45 صباحاً إلى 12:35 ظهراً، وتتخللها الفسحة من 9:25 إلى 9:55 صباحاً، والصلاة من 12:35 إلى 1:05 ظهراً. اضغطوا على فصل ابنكم لفتح جدوله. |
-| `schedule.exams` | On a day with a test, the school day follows the Zero Period bell instead. See Tests and exams. | أما في أيام الاختبارات فيُطبَّق جدول الحصة الصفرية، وتجدونه في قسم الاختبارات. |
 | `schedule.pill.9a` | Grade 9A class timetable | الجدول الدراسي للفصل 9A |
 | `schedule.pill.9b` | Grade 9B class timetable | الجدول الدراسي للفصل 9B |
 | `schedule.pill.9c` | Grade 9C class timetable | الجدول الدراسي للفصل 9C |
@@ -157,41 +156,6 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | `exams.q2.rem.missed` | A student who misses a quiz must provide a valid excuse, such as a Sehhaty sick leave note. | على الطالب الذي يتغيب عن اختبار قصير أن يقدّم عذراً مقبولاً، مثل تقرير إجازة مرضية من تطبيق صحتي. |
 | `exams.q2.rem.tech` | If your child has a technical problem during a quiz, call Mr. Abdul Salam Tawab on 051 124 3618, or Mr. Farhan Hussein, Head of School, on 054 987 4933. | إذا واجه ابنكم مشكلة تقنية أثناء الاختبار القصير، فاتصلوا بالأستاذ Abdul Salam Tawab على الرقم 051 124 3618، أو بمدير المدرسة الأستاذ Farhan Hussein على الرقم 054 987 4933. |
 | `exams.q2.docs.h` | The school’s letters, 1 December 2026 | رسائل المدرسة، 1 ديسمبر 2026 |
-| `exams.q1.h` | Semester One Mid-Term Tests: postponed | اختبارات منتصف الفصل الدراسي الأول: مؤجلة |
-| `exams.lead` | On 15 October 2026 the school postponed the Semester One Mid-Term Tests, which were due to start on Sunday 18 October. After the recent period of online learning, many students have not been able to revise as fully as they would like, and some still have their books at school. The school hopes to hold the tests the following week, but that depends on circumstances beyond its control, and no new dates have been confirmed. It will tell you as soon as it knows more, and the day-by-day schedule will appear here once the new dates are issued. | في 15 أكتوبر 2026 قررت إدارة المدرسة تأجيل اختبارات منتصف الفصل الدراسي الأول، التي كان من المقرر أن تبدأ يوم الأحد 18 أكتوبر. فبسبب الفترة الأخيرة من التعلم عن بُعد، لم يتمكن كثير من الطلاب من المراجعة بالقدر الذي يرغبون فيه، ولا تزال كتب بعضهم في المدرسة. وتأمل المدرسة أن تُعقد الاختبارات في الأسبوع الذي يليه، إلا أن ذلك يعتمد على ظروف خارجة عن إرادتها، ولم تُحدَّد مواعيد جديدة بعد. وستوافيكم المدرسة بالمستجدات فور توفر مزيد من المعلومات، وسيُنشر الجدول اليومي هنا فور صدور المواعيد الجديدة. |
-| `exams.marks` | On a test day the test is from 7:55 to 8:55 AM, after periods 1 and 2, so the school day still starts at 6:30 AM and ends at 1:05 PM as usual. Each test is worth 10 of the 20 marks for Quarter 1, as set out under How marks are built. | في يوم الاختبار يُجرى الاختبار من 7:55 إلى 8:55 صباحاً بعد الحصتين الأولى والثانية، ولذلك يبدأ اليوم الدراسي في 6:30 صباحاً وينتهي في 1:05 ظهراً كالمعتاد. وتُخصَّص لكل اختبار 10 درجات من أصل 20 درجة للربع الأول، كما هو مبيّن في طريقة احتساب الدرجات. |
-| `exams.lead2` | No phone, smartwatch or other electronic device is allowed in the test room. See Policies. | لا يُسمح بالجوال ولا بالساعة الذكية ولا بأي جهاز إلكتروني آخر في قاعة الاختبار. وللمزيد راجعوا قسم السياسات. |
-| `exams.bell.h` | The school day on a test day | اليوم الدراسي في أيام الاختبارات |
-| `exams.bell.p` | On a test day the school day follows the Zero Period bell below instead of the usual timetable: every period is 35 minutes instead of 40, the test fills Zero Period, and lessons carry on afterwards until 1:05 PM. Grade 9 has one table and Grades 10 to 12 another, because their morning break falls at different times. On a day without a test, the usual timetable runs. | في يوم الاختبار يسير اليوم الدراسي وفق جدول الحصة الصفرية أدناه بدلاً من الجدول الدراسي المعتاد: تصبح مدة كل حصة 35 دقيقة بدلاً من 40، ويشغل الاختبار الحصة الصفرية، ثم تستمر الدراسة بعده حتى 1:05 ظهراً. وللصف 9 جدول، وللصفوف من 10 إلى 12 جدول آخر، لأن موعد الفسحة الأولى يختلف بينهما. وفي الأيام التي لا اختبار فيها يُعمل بالجدول الدراسي المعتاد. |
-| `exams.th.period` | Period | الحصة |
-| `exams.th.time` | Time | الوقت |
-| `exams.l.hr` | Homeroom | حصة الريادة |
-| `exams.t.0630` | 6:30 – 6:45 AM | من 6:30 إلى 6:45 صباحاً |
-| `exams.l.p1` | Period 1 | الحصة الأولى |
-| `exams.t.0645` | 6:45 – 7:20 AM | من 6:45 إلى 7:20 صباحاً |
-| `exams.l.p2` | Period 2 | الحصة الثانية |
-| `exams.t.0720` | 7:20 – 7:55 AM | من 7:20 إلى 7:55 صباحاً |
-| `exams.l.zero` | Test (Zero Period) | الاختبار (الحصة الصفرية) |
-| `exams.t.0755` | 7:55 – 8:55 AM | من 7:55 إلى 8:55 صباحاً |
-| `exams.l.break` | Break | الفسحة |
-| `exams.t.0855a` | 8:55 – 9:15 AM | من 8:55 إلى 9:15 صباحاً |
-| `exams.l.p3` | Period 3 | الحصة الثالثة |
-| `exams.t.0915` | 9:15 – 9:50 AM | من 9:15 إلى 9:50 صباحاً |
-| `exams.l.p4` | Period 4 | الحصة الرابعة |
-| `exams.t.0950` | 9:50 – 10:25 AM | من 9:50 إلى 10:25 صباحاً |
-| `exams.l.p5` | Period 5 | الحصة الخامسة |
-| `exams.t.1025` | 10:25 – 11:00 AM | من 10:25 إلى 11:00 صباحاً |
-| `exams.l.p6` | Period 6 | الحصة السادسة |
-| `exams.t.1100` | 11:00 – 11:35 AM | من 11:00 إلى 11:35 صباحاً |
-| `exams.l.p7` | Period 7 | الحصة السابعة |
-| `exams.t.1135` | 11:35 AM – 12:10 PM | من 11:35 صباحاً إلى 12:10 ظهراً |
-| `exams.t.1210` | 12:10 – 12:30 PM | من 12:10 إلى 12:30 ظهراً |
-| `exams.l.p8` | Period 8 | الحصة الثامنة |
-| `exams.t.1230` | 12:30 – 1:05 PM | من 12:30 إلى 1:05 ظهراً |
-| `exams.bell.g1012` | Grades 10 to 12 | الصفوف من 10 إلى 12 |
-| `exams.t.0855b` | 8:55 – 9:30 AM | من 8:55 إلى 9:30 صباحاً |
-| `exams.t.0930` | 9:30 – 10:05 AM | من 9:30 إلى 10:05 صباحاً |
-| `exams.t.1005` | 10:05 – 10:25 AM | من 10:05 إلى 10:25 صباحاً |
 
 ## s3
 
@@ -555,18 +519,15 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | `updates.2026-12-01-quizzes-q2.title` | Quarter 2 quizzes, Sunday 6 to Thursday 17 December | الاختبارات القصيرة للربع الثاني، من الأحد 6 إلى الخميس 17 ديسمبر |
 | `updates.2026-12-01-quizzes-q2.text` | Every quiz is online on Schoology, from 4:00 to 5:00 PM, with a second quiz from 5:00 to 6:00 PM for 9IG and 10IG on Thursday 10 December. Tests and exams has the day-by-day schedule for 9IG, 10IG, 11AS and 12A2, and the school’s letter for each. | تُجرى جميع الاختبارات القصيرة عن بُعد عبر Schoology من 4:00 إلى 5:00 مساءً، ويُضاف للصفين 9IG و10IG اختبار ثانٍ يوم الخميس 10 ديسمبر من 5:00 إلى 6:00 مساءً. وتجدون في قسم الاختبارات الجدول اليومي للصفوف 9IG و10IG و11AS و12A2، ورسالة المدرسة لكل منها. |
 | `updates.2026-12-01-quizzes-q2.label` | See Tests and exams | عرض قسم الاختبارات |
-| `updates.2026-10-17-midterm-postponed.title` | Mid-Term Tests postponed, new dates to follow | تأجيل اختبارات منتصف الفصل، وستُعلن المواعيد الجديدة لاحقاً |
-| `updates.2026-10-17-midterm-postponed.text` | On 15 October the school postponed the Semester One Mid-Term Tests, which were due to start on Sunday 18 October, because of the recent period of online learning. It hopes to hold them the following week, but no new dates have been confirmed yet. The school will tell you as soon as it knows more, and the new schedule will appear here. | في 15 أكتوبر قررت إدارة المدرسة تأجيل اختبارات منتصف الفصل الدراسي الأول، التي كان من المقرر أن تبدأ يوم الأحد 18 أكتوبر، بسبب الفترة الأخيرة من التعلم عن بُعد. وتأمل المدرسة أن تُعقد الاختبارات في الأسبوع الذي يليه، إلا أنه لم تُحدَّد مواعيد جديدة بعد. وستوافيكم المدرسة بالمستجدات فور توفر مزيد من المعلومات، وسيُنشر الجدول الجديد هنا. |
-| `updates.2026-10-17-midterm-postponed.label` | See Tests and exams | عرض قسم الاختبارات |
+| `updates.2026-10-17-midterm-postponed.title` | Mid-Term Tests postponed on 15 October | تأجيل اختبارات منتصف الفصل في 15 أكتوبر |
+| `updates.2026-10-17-midterm-postponed.text` | On 15 October the school postponed the Semester One Mid-Term Tests, which were due to start on Sunday 18 October, because of the recent period of online learning. | في 15 أكتوبر قررت إدارة المدرسة تأجيل اختبارات منتصف الفصل الدراسي الأول، التي كان من المقرر أن تبدأ يوم الأحد 18 أكتوبر، بسبب الفترة الأخيرة من التعلم عن بُعد. |
 | `updates.2026-10-10-ask-form.title` | Ask a question any time, parents and students | اطرحوا أسئلتكم في أي وقت، أولياء الأمور والطلاب |
 | `updates.2026-10-10-ask-form.text` | The question form from the Meet & Greet now stays open all year, for parents and for students. Send any question at any time and we will come back to you. | نموذج الأسئلة الذي استُخدم في اللقاء التعريفي يبقى مفتوحاً طوال العام لأولياء الأمور والطلاب. أرسلوا أي سؤال في أي وقت وسنرد عليكم. |
 | `updates.2026-10-10-ask-form.label` | Open the form | فتح النموذج |
 | `updates.2026-10-10-midterm.title` | Mid-Term Tests were to run from 18 to 28 October | كان من المقرر أن تُعقد اختبارات منتصف الفصل من 18 إلى 28 أكتوبر |
-| `updates.2026-10-10-midterm.text` | This schedule was withdrawn when the school postponed the tests on 15 October. See the later notice, and Tests and exams, for what happens next. | سُحب هذا الجدول عندما قررت المدرسة تأجيل الاختبارات في 15 أكتوبر. وللاطلاع على المستجدات راجعوا الإشعار اللاحق وقسم الاختبارات. |
-| `updates.2026-10-10-midterm.label` | See Tests and exams | عرض قسم الاختبارات |
+| `updates.2026-10-10-midterm.text` | This schedule was withdrawn when the school postponed the tests on 15 October. | سُحب هذا الجدول عندما قررت المدرسة تأجيل الاختبارات في 15 أكتوبر. |
 | `updates.2026-10-10-holiday.title` | No school on Sunday 25 October | لا دراسة يوم الأحد 25 أكتوبر |
-| `updates.2026-10-10-holiday.text` | Sunday 25 October is a holiday, with no school. The Mid-Term Tests that were to continue after it have been postponed. | يوم الأحد 25 أكتوبر إجازة، ولا دراسة فيه. أما اختبارات منتصف الفصل التي كان من المقرر أن تستمر بعده فقد أُجِّلت. |
-| `updates.2026-10-10-holiday.label` | See Tests and exams | عرض قسم الاختبارات |
+| `updates.2026-10-10-holiday.text` | Sunday 25 October was a holiday, with no school. | كان يوم الأحد 25 أكتوبر إجازة، ولم تكن فيه دراسة. |
 | `updates.2026-10-03-arabic.title` | The hub is now in Arabic too | البوابة متاحة الآن باللغة العربية |
 | `updates.2026-10-03-arabic.text` | Tap العربية at the top of the page to read everything in Arabic. Tap English to switch back. The documents themselves are still in English. | اضغطوا على «العربية» أعلى الصفحة لقراءة جميع المحتويات بالعربية، واضغطوا على English للعودة. أما المستندات نفسها فما زالت بالإنجليزية. |
 | `updates.2026-09-27-online-week.title` | Urgent: lessons are online this week, 27 September to 1 October | عاجل: الدراسة عن بُعد هذا الأسبوع، من 27 سبتمبر إلى 1 أكتوبر |

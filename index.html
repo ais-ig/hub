@@ -915,13 +915,8 @@ table.data tr.semtot td {
    soft ink, not the muted grey, so it still passes AA contrast. */
 table.data tr.off td { color: var(--ink-soft); }
 table.data tr.off td.s { color: var(--ink-soft); font-weight: 400; }
-/* The test row in a bell table: the gold tint of tr.semtot, at normal size. */
-table.data tr.test td { background: var(--gold-tint-2); font-weight: 700; color: var(--navy-deep); }
-/* The day or period stays on one line; the subject column wraps instead. */
+/* The day stays on one line; the subject column wraps instead. */
 table.data.plain td.s { white-space: nowrap; }
-/* The two Zero Period bells: stacked on a phone, side by side from 720px. */
-.bells { display: grid; gap: 12px; margin-top: 12px; }
-.bells h4 { margin-bottom: 6px; }
 table.data td.none { color: var(--muted); }
 
 /* --- choose-one pairs (Grade 9) --- */
@@ -1182,7 +1177,6 @@ footer .top:hover { color: var(--gold); border-color: var(--gold); }
   .two > .card { margin-bottom: 0; }
   .three { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; align-items: start; margin-bottom: 12px; }
   .three > .card { margin-bottom: 0; }
-  .bells { grid-template-columns: 1fr 1fr; align-items: start; }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -1414,11 +1408,9 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
          16 September 2026 at 11:59 PM, and can be deleted at any edit. The
          Tests and exams button names the current round. Since 1 December
          2026 that is the Quarter 2 quizzes, so it retires itself after the
-         last quiz, Thursday 17 December 2026 at 11:59 PM. The postponed
-         Semester One Mid-Term Tests (school letter of 15 October 2026) stay
-         in the section below the quizzes with no button of their own; when
-         their new window is issued, the button names them again with that
-         window's last test day. -->
+         last quiz, Thursday 17 December 2026 at 11:59 PM. Give the next
+         round's button the same data-until and hidden, set to its last test
+         day. -->
     <div class="ctas">
       <a class="btn gold" href="https://forms.gle/WNYxBGu17yEsBJTp9" target="_blank" rel="noopener" data-until="2026-09-16T23:59:00+03:00" hidden data-i18n="hero.cta.council">Apply for Student Council</a>
       <a class="btn gold" href="#exams" data-until="2026-12-17T23:59:00+03:00" hidden data-i18n="hero.cta.exams">Quarter 2 Quizzes</a>
@@ -1485,14 +1477,12 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
   {
     "id": "2026-10-17-midterm-postponed",
     "date": "2026-10-17",
-    "title": "Mid-Term Tests postponed, new dates to follow",
-    "titleAr": "تأجيل اختبارات منتصف الفصل، وستُعلن المواعيد الجديدة لاحقاً",
-    "text": "On 15 October the school postponed the Semester One Mid-Term Tests, which were due to start on Sunday 18 October, because of the recent period of online learning. It hopes to hold them the following week, but no new dates have been confirmed yet. The school will tell you as soon as it knows more, and the new schedule will appear here.",
-    "textAr": "في 15 أكتوبر قررت إدارة المدرسة تأجيل اختبارات منتصف الفصل الدراسي الأول، التي كان من المقرر أن تبدأ يوم الأحد 18 أكتوبر، بسبب الفترة الأخيرة من التعلم عن بُعد. وتأمل المدرسة أن تُعقد الاختبارات في الأسبوع الذي يليه، إلا أنه لم تُحدَّد مواعيد جديدة بعد. وستوافيكم المدرسة بالمستجدات فور توفر مزيد من المعلومات، وسيُنشر الجدول الجديد هنا.",
-    "href": "#exams",
-    "label": "See Tests and exams",
-    "labelAr": "عرض قسم الاختبارات",
-    "hAr": "ea1720b0"
+    "newUntil": "2026-11-30",
+    "title": "Mid-Term Tests postponed on 15 October",
+    "titleAr": "تأجيل اختبارات منتصف الفصل في 15 أكتوبر",
+    "text": "On 15 October the school postponed the Semester One Mid-Term Tests, which were due to start on Sunday 18 October, because of the recent period of online learning.",
+    "textAr": "في 15 أكتوبر قررت إدارة المدرسة تأجيل اختبارات منتصف الفصل الدراسي الأول، التي كان من المقرر أن تبدأ يوم الأحد 18 أكتوبر، بسبب الفترة الأخيرة من التعلم عن بُعد.",
+    "hAr": "f9281ae8"
   },
   {
     "id": "2026-10-10-ask-form",
@@ -1512,12 +1502,9 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
     "newUntil": "2026-10-16",
     "title": "Mid-Term Tests were to run from 18 to 28 October",
     "titleAr": "كان من المقرر أن تُعقد اختبارات منتصف الفصل من 18 إلى 28 أكتوبر",
-    "text": "This schedule was withdrawn when the school postponed the tests on 15 October. See the later notice, and Tests and exams, for what happens next.",
-    "textAr": "سُحب هذا الجدول عندما قررت المدرسة تأجيل الاختبارات في 15 أكتوبر. وللاطلاع على المستجدات راجعوا الإشعار اللاحق وقسم الاختبارات.",
-    "href": "#exams",
-    "label": "See Tests and exams",
-    "labelAr": "عرض قسم الاختبارات",
-    "hAr": "40e080da"
+    "text": "This schedule was withdrawn when the school postponed the tests on 15 October.",
+    "textAr": "سُحب هذا الجدول عندما قررت المدرسة تأجيل الاختبارات في 15 أكتوبر.",
+    "hAr": "cffb0e48"
   },
   {
     "id": "2026-10-10-holiday",
@@ -1525,12 +1512,9 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
     "newUntil": "2026-10-25",
     "title": "No school on Sunday 25 October",
     "titleAr": "لا دراسة يوم الأحد 25 أكتوبر",
-    "text": "Sunday 25 October is a holiday, with no school. The Mid-Term Tests that were to continue after it have been postponed.",
-    "textAr": "يوم الأحد 25 أكتوبر إجازة، ولا دراسة فيه. أما اختبارات منتصف الفصل التي كان من المقرر أن تستمر بعده فقد أُجِّلت.",
-    "href": "#exams",
-    "label": "See Tests and exams",
-    "labelAr": "عرض قسم الاختبارات",
-    "hAr": "b6d4aa32"
+    "text": "Sunday 25 October was a holiday, with no school.",
+    "textAr": "كان يوم الأحد 25 أكتوبر إجازة، ولم تكن فيه دراسة.",
+    "hAr": "fa4a4523"
   },
   {
     "id": "2026-10-03-arabic",
@@ -1734,7 +1718,6 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
     </div>
 
     <p class="tt-note" data-i18n="schedule.note">The week runs Sunday to Thursday. Homeroom is at 6:30 AM, periods 1 to 8 run from 6:45 AM to 12:35 PM with break from 9:25 to 9:55, and Salah is from 12:35 to 1:05 PM. Tap your child’s class to open their timetable.</p>
-    <p class="tt-note" data-i18n="schedule.exams">On a day with a test, the school day follows the Zero Period bell instead. See <a href="#exams">Tests and exams</a>.</p>
 
     <div class="tt-grp">
       <span class="lb" data-i18n="common.grade9">Grade 9</span>
@@ -1781,7 +1764,7 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
 <!-- ============ TESTS AND EXAMS ============ -->
 <!-- The current round of tests or exams, swapped each round; between rounds
      it names the next one. See README, "Updating the exam schedule".
-     State since 1 December 2026: the Quarter 2 quizzes come first, Sunday 6
+     State since 1 December 2026: the Quarter 2 quizzes, and nothing else, Sunday 6
      to Thursday 17 December 2026, online on Schoology from 4:00 to 5:00 PM.
      Their source is the school's parent letters issued by the Head of
      Section on 1 December 2026, one per grade and stream, in
@@ -1790,31 +1773,20 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
      the library; the two Arts letters are girls only and stay hosted but
      unlinked. The letters list both sections' technical support; this page
      gives the boys contacts only. The grade labels 9IG, 10IG, 11AS and 12A2
-     are the Head of Section's. The postponed Semester One round follows
-     under its own heading, unchanged, with the bell card.
-     The postponed round, as it has stood since 17 October 2026: the Semester One Mid-Term Tests, Sunday 18
-     to Wednesday 28 October, were postponed by the school on 15 October
-     2026 ("Postponement of Mid-Semester Tests", the bilingual letter sent
-     to parents on WhatsApp), with no new dates. The day-by-day tables came
-     out; their Arabic is kept in docs/exams/i18n-ar-tables-2026-10.json,
-     ready for merge when the new window is issued. The round's sources
-     stand for its return: the two Mid-Term Test Schedule sheets issued
-     5 October 2026 (Grades 9 to 10, and Grades 11 to 12 Science stream)
-     and the Zero Period bell sheet, whose Grades 4 to 9 table is Grade 9
-     here and whose Grades 10 to 12 table is Grades 10 to 12. The device
-     line is the IT portal's rule (smartstudygrid.github.io/mid-term-2026/),
-     forwarded by the Head of Section; the marks sentence is the Teachers'
-     Guide assessment breakdown, the source of #s4. The holiday on Sunday
-     25 October was confirmed by the Head of Section on 10 October 2026 and
-     keeps its own notice. The Section's own student-facing sheet is not a
-     source: only material the school issued or the Head of Section
-     forwarded goes to parents.
+     are the Head of Section's.
+     The Semester One Mid-Term Tests (Sunday 18 to Wednesday 28 October
+     2026), postponed by the school on 15 October 2026, were never held. At
+     the owner's decision their postponement notice, the Zero Period bell
+     card and the cross-reference under the timetable note came off the
+     page on 1 December 2026; the last page that carried them is
+     git show ddba297:index.html. The Section's own student-facing sheets
+     are not a source: only material the school issued or the Head of
+     Section forwarded goes to parents.
      The window, when there is one, is stated here, in the hero button's
      data-until and in the notices' title and text: move them together. A
      notice's newUntil only ends the 14-day New window early, so a round
      longer than that gets a reminder notice scheduled with a later date and
-     held back until then; the postponed round's reminder was deleted on
-     17 October, before its day, so no parent saw it. -->
+     held back until then, as 2026-12-13-quizzes-week-17 is. -->
 <section class="sec alt" id="exams">
   <div class="in">
     <div class="st">
@@ -1913,62 +1885,6 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
         <span class="tx"><span class="tt" data-i18n="doc.q2.all.t">All quiz schedules in one file</span><span class="sb" data-i18n="doc.q2.all.sb">PDF, Quarter 2, every letter, 6 pages</span></span>
         <span class="ar" aria-hidden="true">→</span>
       </a>
-    </div>
-
-    <h3 style="margin-top:28px" data-i18n="exams.q1.h">Semester One Mid-Term Tests: postponed</h3>
-    <p data-i18n="exams.lead">On 15 October 2026 the school postponed the Semester One Mid-Term Tests, which were due to start on Sunday 18 October. After the recent period of online learning, many students have not been able to revise as fully as they would like, and some still have their books at school. The school hopes to hold the tests the following week, but that depends on circumstances beyond its control, and no new dates have been confirmed. It will tell you as soon as it knows more, and the day-by-day schedule will appear here once the new dates are issued.</p>
-    <p data-i18n="exams.marks">On a test day the test is from 7:55 to 8:55 AM, after periods 1 and 2, so the school day still starts at 6:30 AM and ends at 1:05 PM as usual. Each test is worth 10 of the 20 marks for Quarter 1, as set out under <a href="#s4">How marks are built</a>.</p>
-    <p style="margin-bottom:16px" data-i18n="exams.lead2">No phone, smartwatch or other electronic device is allowed in the test room. See <a href="#s7">Policies</a>.</p>
-
-    <div class="card">
-      <h3 data-i18n="exams.bell.h">The school day on a test day</h3>
-      <p class="small" data-i18n="exams.bell.p">On a test day the school day follows the Zero Period bell below instead of the usual timetable: every period is 35 minutes instead of 40, the test fills Zero Period, and lessons carry on afterwards until 1:05 PM. Grade 9 has one table and Grades 10 to 12 another, because their morning break falls at different times. On a day without a test, the usual timetable runs.</p>
-      <div class="bells">
-        <div>
-          <h4 data-i18n="common.grade9">Grade 9</h4>
-          <div class="scroll">
-            <table class="data plain">
-              <thead><tr><th scope="col" data-i18n="exams.th.period">Period</th><th scope="col" data-i18n="exams.th.time">Time</th></tr></thead>
-              <tbody>
-                <tr><td class="s" data-i18n="exams.l.hr">Homeroom</td><td data-i18n="exams.t.0630">6:30 – 6:45 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p1">Period 1</td><td data-i18n="exams.t.0645">6:45 – 7:20 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p2">Period 2</td><td data-i18n="exams.t.0720">7:20 – 7:55 AM</td></tr>
-                <tr class="test"><td class="s" data-i18n="exams.l.zero">Test (Zero Period)</td><td data-i18n="exams.t.0755">7:55 – 8:55 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.break">Break</td><td data-i18n="exams.t.0855a">8:55 – 9:15 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p3">Period 3</td><td data-i18n="exams.t.0915">9:15 – 9:50 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p4">Period 4</td><td data-i18n="exams.t.0950">9:50 – 10:25 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p5">Period 5</td><td data-i18n="exams.t.1025">10:25 – 11:00 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p6">Period 6</td><td data-i18n="exams.t.1100">11:00 – 11:35 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p7">Period 7</td><td data-i18n="exams.t.1135">11:35 AM – 12:10 PM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.break">Break</td><td data-i18n="exams.t.1210">12:10 – 12:30 PM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p8">Period 8</td><td data-i18n="exams.t.1230">12:30 – 1:05 PM</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-        <div>
-          <h4 data-i18n="exams.bell.g1012">Grades 10 to 12</h4>
-          <div class="scroll">
-            <table class="data plain">
-              <thead><tr><th scope="col" data-i18n="exams.th.period">Period</th><th scope="col" data-i18n="exams.th.time">Time</th></tr></thead>
-              <tbody>
-                <tr><td class="s" data-i18n="exams.l.hr">Homeroom</td><td data-i18n="exams.t.0630">6:30 – 6:45 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p1">Period 1</td><td data-i18n="exams.t.0645">6:45 – 7:20 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p2">Period 2</td><td data-i18n="exams.t.0720">7:20 – 7:55 AM</td></tr>
-                <tr class="test"><td class="s" data-i18n="exams.l.zero">Test (Zero Period)</td><td data-i18n="exams.t.0755">7:55 – 8:55 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p3">Period 3</td><td data-i18n="exams.t.0855b">8:55 – 9:30 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p4">Period 4</td><td data-i18n="exams.t.0930">9:30 – 10:05 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.break">Break</td><td data-i18n="exams.t.1005">10:05 – 10:25 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p5">Period 5</td><td data-i18n="exams.t.1025">10:25 – 11:00 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p6">Period 6</td><td data-i18n="exams.t.1100">11:00 – 11:35 AM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p7">Period 7</td><td data-i18n="exams.t.1135">11:35 AM – 12:10 PM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.break">Break</td><td data-i18n="exams.t.1210">12:10 – 12:30 PM</td></tr>
-                <tr><td class="s" data-i18n="exams.l.p8">Period 8</td><td data-i18n="exams.t.1230">12:30 – 1:05 PM</td></tr>
-              </tbody>
-            </table>
-          </div>
-        </div>
-      </div>
     </div>
   </div>
 </section>
@@ -2845,7 +2761,6 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
   "schedule.title": { "h": "04cb0762", "ar": "الجداول الدراسية" },
   "schedule.sub": { "h": "a05f539d", "ar": "الصفوف من 9 إلى 12 · مقر البنين · يُعمل بها اعتباراً من الأحد 27 سبتمبر 2026" },
   "schedule.note": { "h": "8e9b7ffc", "ar": "أسبوع الدراسة من الأحد إلى الخميس. حصة الريادة في 6:30 صباحاً، والحصص من 1 إلى 8 من 6:45 صباحاً إلى 12:35 ظهراً، وتتخللها الفسحة من 9:25 إلى 9:55 صباحاً، والصلاة من 12:35 إلى 1:05 ظهراً. اضغطوا على فصل ابنكم لفتح جدوله." },
-  "schedule.exams": { "h": "e3c522ca", "ar": "أما في أيام الاختبارات فيُطبَّق جدول الحصة الصفرية، وتجدونه في قسم <a href=\"#exams\">الاختبارات</a>." },
   "common.grade9": { "h": "5059f121", "ar": "الصف التاسع" },
   "schedule.pill.9a": { "h": "fa64e5d4", "ar": "الجدول الدراسي للفصل 9A" },
   "schedule.pill.9b": { "h": "a6ee5bd2", "ar": "الجدول الدراسي للفصل 9B" },
@@ -2910,41 +2825,6 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
   "doc.q2.g12.t": { "h": "7123fd6b", "ar": "جدول الاختبارات القصيرة للصف 12A2، المسار العلمي" },
   "doc.q2.all.t": { "h": "72425314", "ar": "جميع جداول الاختبارات القصيرة في ملف واحد" },
   "doc.q2.all.sb": { "h": "d8b08b23", "ar": "PDF، الربع الثاني، جميع الرسائل، 6 صفحات" },
-  "exams.q1.h": { "h": "346fd393", "ar": "اختبارات منتصف الفصل الدراسي الأول: مؤجلة" },
-  "exams.lead": { "h": "4657fdf8", "ar": "في 15 أكتوبر 2026 قررت إدارة المدرسة تأجيل اختبارات منتصف الفصل الدراسي الأول، التي كان من المقرر أن تبدأ يوم الأحد 18 أكتوبر. فبسبب الفترة الأخيرة من التعلم عن بُعد، لم يتمكن كثير من الطلاب من المراجعة بالقدر الذي يرغبون فيه، ولا تزال كتب بعضهم في المدرسة. وتأمل المدرسة أن تُعقد الاختبارات في الأسبوع الذي يليه، إلا أن ذلك يعتمد على ظروف خارجة عن إرادتها، ولم تُحدَّد مواعيد جديدة بعد. وستوافيكم المدرسة بالمستجدات فور توفر مزيد من المعلومات، وسيُنشر الجدول اليومي هنا فور صدور المواعيد الجديدة." },
-  "exams.marks": { "h": "ae1057dc", "ar": "في يوم الاختبار يُجرى الاختبار من 7:55 إلى 8:55 صباحاً بعد الحصتين الأولى والثانية، ولذلك يبدأ اليوم الدراسي في 6:30 صباحاً وينتهي في 1:05 ظهراً كالمعتاد. وتُخصَّص لكل اختبار 10 درجات من أصل 20 درجة للربع الأول، كما هو مبيّن في <a href=\"#s4\">طريقة احتساب الدرجات</a>." },
-  "exams.lead2": { "h": "2dcf695f", "ar": "لا يُسمح بالجوال ولا بالساعة الذكية ولا بأي جهاز إلكتروني آخر في قاعة الاختبار. وللمزيد راجعوا قسم <a href=\"#s7\">السياسات</a>." },
-  "exams.bell.h": { "h": "6fb7216b", "ar": "اليوم الدراسي في أيام الاختبارات" },
-  "exams.bell.p": { "h": "e80dd497", "ar": "في يوم الاختبار يسير اليوم الدراسي وفق جدول الحصة الصفرية أدناه بدلاً من الجدول الدراسي المعتاد: تصبح مدة كل حصة 35 دقيقة بدلاً من 40، ويشغل الاختبار الحصة الصفرية، ثم تستمر الدراسة بعده حتى 1:05 ظهراً. وللصف 9 جدول، وللصفوف من 10 إلى 12 جدول آخر، لأن موعد الفسحة الأولى يختلف بينهما. وفي الأيام التي لا اختبار فيها يُعمل بالجدول الدراسي المعتاد." },
-  "exams.th.period": { "h": "170a28a9", "ar": "الحصة" },
-  "exams.th.time": { "h": "6c82e6dd", "ar": "الوقت" },
-  "exams.l.hr": { "h": "71e499b3", "ar": "حصة الريادة" },
-  "exams.t.0630": { "h": "f77b8cd0", "ar": "من 6:30 إلى 6:45 صباحاً" },
-  "exams.l.p1": { "h": "880146de", "ar": "الحصة الأولى" },
-  "exams.t.0645": { "h": "99c8a8ad", "ar": "من 6:45 إلى 7:20 صباحاً" },
-  "exams.l.p2": { "h": "dd4aef26", "ar": "الحصة الثانية" },
-  "exams.t.0720": { "h": "745c8fd8", "ar": "من 7:20 إلى 7:55 صباحاً" },
-  "exams.l.zero": { "h": "99727349", "ar": "الاختبار (الحصة الصفرية)" },
-  "exams.t.0755": { "h": "7d530e6a", "ar": "من 7:55 إلى 8:55 صباحاً" },
-  "exams.l.break": { "h": "7c9d6bf3", "ar": "الفسحة" },
-  "exams.t.0855a": { "h": "9efa9be4", "ar": "من 8:55 إلى 9:15 صباحاً" },
-  "exams.l.p3": { "h": "c9d31edc", "ar": "الحصة الثالثة" },
-  "exams.t.0915": { "h": "9a947b3b", "ar": "من 9:15 إلى 9:50 صباحاً" },
-  "exams.l.p4": { "h": "748cf562", "ar": "الحصة الرابعة" },
-  "exams.t.0950": { "h": "33a7bc44", "ar": "من 9:50 إلى 10:25 صباحاً" },
-  "exams.l.p5": { "h": "a1708a6f", "ar": "الحصة الخامسة" },
-  "exams.t.1025": { "h": "5c28dd32", "ar": "من 10:25 إلى 11:00 صباحاً" },
-  "exams.l.p6": { "h": "054781c7", "ar": "الحصة السادسة" },
-  "exams.t.1100": { "h": "03d28b8b", "ar": "من 11:00 إلى 11:35 صباحاً" },
-  "exams.l.p7": { "h": "3ca9dabb", "ar": "الحصة السابعة" },
-  "exams.t.1135": { "h": "6b92a9d8", "ar": "من 11:35 صباحاً إلى 12:10 ظهراً" },
-  "exams.t.1210": { "h": "1bc1d988", "ar": "من 12:10 إلى 12:30 ظهراً" },
-  "exams.l.p8": { "h": "5088659c", "ar": "الحصة الثامنة" },
-  "exams.t.1230": { "h": "8c4dd99c", "ar": "من 12:30 إلى 1:05 ظهراً" },
-  "exams.bell.g1012": { "h": "606189b0", "ar": "الصفوف من 10 إلى 12" },
-  "exams.t.0855b": { "h": "034bcbea", "ar": "من 8:55 إلى 9:30 صباحاً" },
-  "exams.t.0930": { "h": "67fa8651", "ar": "من 9:30 إلى 10:05 صباحاً" },
-  "exams.t.1005": { "h": "3e4c1bb2", "ar": "من 10:05 إلى 10:25 صباحاً" },
   "results.title": { "h": "0f05f636", "ar": "نتائج IGCSE للعام الدراسي <span dir=\"ltr\">2025/26</span>" },
   "results.sub": { "h": "dcb6ccb9", "ar": "718 نتيجة في 20 مادة، حققها 192 من الطلاب المتقدمين&nbsp;للاختبارات، لدى جميع هيئات الاختبارات مجتمعة" },
   "results.stat1": { "h": "d45240c0", "ar": "من النتائج بأعلى التقديرات: 9 أو 8 أو <span dir=\"ltr\">A*</span>" },

@@ -355,3 +355,64 @@ numbers).
    terms to the glossary.
 3. Remove the quiz content after 17 December; see README, "A round beside a
    postponed one".
+
+## Seventh pass, 1 December 2026: the Mid-Term Tests come off
+
+The owner decided that the Semester One Mid-Term Tests, postponed by the
+school on 15 October 2026, never happened and will not happen, and that
+keeping them on the page confuses parents. Everything that presented them
+as current, pending or upcoming came off. This answers item 1 under "Open"
+in the fifth and sixth passes. Work done on `main` from ddba297, committed
+locally, nothing pushed.
+
+### What came off the page, in both languages
+
+- In `#exams`: the heading "Semester One Mid-Term Tests: postponed"
+  (`exams.q1.h`), the postponement paragraph (`exams.lead`), the test time
+  and marks paragraph (`exams.marks`), the device line (`exams.lead2`) and
+  the Zero Period bell card with its two tables. The section is now the
+  Quarter 2 quizzes alone.
+- Under the timetable note in `#schedule`: "On a day with a test, the
+  school day follows the Zero Period bell instead. See Tests and exams."
+  (`schedule.exams`).
+- The 36 Arabic entries those elements used, deleted after the check named
+  each as an orphan. Shared keys such as `common.grade9` stay.
+- The bell card's CSS (`tr.test`, `.bells`), which nothing else used.
+- The hero comment and the section comment no longer describe the round
+  as pending. No library row, Start here card or hero button existed only
+  for it: the letters were never published (D28), and the hero button
+  already named the quizzes (D36).
+
+### The notices
+
+| Notice | Kept, changed or removed | Now |
+|---|---|---|
+| `2026-10-17-midterm-postponed` | Kept, reworded | "Mid-Term Tests postponed on 15 October": the postponement, its date and the school's reason, with no promise of new dates. Link to `#exams` removed. `newUntil` 30 November, the day before the quiz notice that supersedes it. |
+| `2026-10-10-midterm` | Kept, reworded | Title unchanged. Text "This schedule was withdrawn when the school postponed the tests on 15 October.", without "for what happens next". Link removed. `newUntil` 16 October, as before. |
+| `2026-10-10-holiday` | Kept, reworded | Title unchanged. Text "Sunday 25 October was a holiday, with no school.", without the postponement sentence. Link removed. `newUntil` 25 October, as before. |
+
+None was new or unread before the change: the newest was dated 17 October,
+45 days ago, outside the 14-day window. No id changed. The Arabic of each
+was rewritten and stamped. Nothing else in `updatesData` mentioned the
+round.
+
+### Decisions made for you
+
+| # | Decision | Why | To reverse |
+|---|---|---|---|
+| D39 | The notices record the postponement and do not say the tests will not be held. | The source rule: only what the school issued or the Head of Section forwarded goes to parents, and no school notice cancelling the round has been seen. The owner's decision governs the page, not what it announces. | If the school announces it, add a notice and reword these. |
+| D40 | Links to `#exams` came off the three notices. | The section no longer mentions the round, so the link would lead a parent to the quizzes instead. | Put `href`, `label` and `labelAr` back and `stamp`. |
+| D41 | The Zero Period bell's CSS came off with its card, unlike the `.agenda` rules, which were kept for reuse. | The card, its Arabic and its CSS are restored together from `git show ddba297:index.html` if a later round uses that bell. | Restore from that commit. |
+| D42 | `docs/exams/i18n-ar-tables-2026-10.json` stays. | Nothing in the docs says to delete it; it is a record of the tables' Arabic. | Delete it and the two README mentions. |
+| D43 | `#s4`, How marks are built, is unchanged. It still shows a Mid-Term Test worth 10 marks in Quarter 1. | It is the Teachers' Guide breakdown, the school's assessment policy, not the round presented as pending. How the Quarter 1 marks are awarded without the tests is a question for the school. | Edit the table when the school says. |
+
+### Checks run
+
+`node tools/check.mjs`, `bash tools/render-check.sh` (both languages, 380px)
+and `node --test tools/i18n.test.mjs` all passed. The section and the
+timetable note were captured at 380px in English and Arabic and looked at.
+
+### Open
+
+1. How Quarter 1 is marked without the Mid-Term Tests (D43).
+2. The D38 terms still to be added to the glossary.

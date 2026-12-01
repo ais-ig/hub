@@ -67,8 +67,8 @@ Bringing the countdown back for a future event is just those two attributes. The
 There is no event on the page. The Meet & Greet took place on 9 September 2026, and on 12 September 2026 the "Tonight's programme" section it lived in, together with the countdown's live dates, were retired: once the evening had passed, a page still counting down to it and still headed "Parents' Meet & Greet" was actively wrong, not just stale. What replaced it is reference material, updated only when a source document changes:
 
 - **Class timetables** (`#schedule`), the current timetable; see "Updating the timetable" below.
-- **Tests and exams** (`#exams`), the current round of tests or exams and the
-  Zero Period bell for test days; see "Updating the exam schedule" below.
+- **Tests and exams** (`#exams`), the current round of tests or exams; see
+  "Updating the exam schedule" below.
 - Everything from **IGCSE results** down: results, pathway, options, assessment, support, activities, policies and contacts. See `CLAUDE.md`, "Content sources", for what each is duplicated from.
 - **What's changed this year** (`#changelog`), a running log fed by the `updatesData` array; see "Recording a change" below.
 
@@ -158,24 +158,29 @@ their copy.
 **Tests and exams** (`#exams`) carries the current round of tests or exams,
 the way Class timetables carries the current timetable, and is swapped each
 round rather than added to. It went in on 10 October 2026 with the Semester
-One Mid-Term Tests, Sunday 18 to Wednesday 28 October 2026. The sources are
-listed in `CLAUDE.md`, "Content sources".
+One Mid-Term Tests, which the school postponed and never held (see "A
+dropped round" below). Since 1 December 2026 it carries the Quarter 2
+quizzes, Sunday 6 to Thursday 17 December 2026, and nothing else. The
+sources are listed in `CLAUDE.md`, "Content sources".
 
 The window is stated in four places that move together: the section's
 subtitle and lead, the hero button's `data-until` (the last test day, 11:59
 PM Riyadh time), and the title and text of the notice that announces the
 round. A notice's `newUntil` is not one of them: it only ends the 14-day New
-window early, so a notice dated 10 October stops counting as new on
-24 October whatever its `newUntil` says. For a round that runs longer than
+window early, so a notice dated 1 December stops counting as new after
+15 December whatever its `newUntil` says. For a round that runs longer than
 14 days from the notice, add a short reminder notice dated the day it should
 appear: a future date holds an entry back until then (see "Recording a
-change"). The Semester One round has one, `2026-10-24-midterm-resume`, which
-takes over on the Saturday the first two notices stop being new. The Zero
-Period bell has two tables because Grade 9
-follows the school's Grades 4 to 9 bell and Grades 10 to 12 the Grades 10 to
-12 bell; their morning break falls at different times. The 6:30 row is
-written Homeroom, as the Daily Schedule and the timetable note call it, where
-the bell sheet says Assembly.
+change"). The Quarter 2 quizzes have one, `2026-12-13-quizzes-week-17`, for
+Week 17.
+
+The quizzes are online after school, so the section has no bell card. A
+round held in school hours on a special bell, as the Semester One Mid-Term
+Tests were on the school's Zero Period bell, needs that bell in the section
+and a one-line cross-reference under the timetable note, added and removed
+together. The Zero Period bell card, its Arabic and that line, as they last
+stood, are in `git show ddba297:index.html`; the Section's rulings for that
+bell are D6 and D7 in `docs/exams/LOG.md`.
 
 For the next round:
 
@@ -184,11 +189,9 @@ For the next round:
    the `exams.d.*` keys for dates, adding new ones as needed, and delete from
    `i18nAr` every `exams.*` entry whose key has left the page; the check
    names them. Give a holiday or a buffer day a row of its own with
-   `class="off"`, so a gap explains itself. Keep the Zero Period tables and
-   the device line (`exams.lead2`) unless the school issues a new bell sheet
-   or new rules; a round that does not run in Zero Period, such as the Final
-   Examinations, replaces the bell card and rewords the `schedule.exams` line
-   under the timetable note with it.
+   `class="off"`, so a gap explains itself. If the round runs on a special
+   bell, add the bell card and the timetable cross-reference with it (see
+   above). Keep the library rows of the round before, as a record.
 2. Set the hero button's `data-until` to the last test day, and change its
    text if the round has another name.
 3. Add one notice to `updatesData` announcing the round, with the window in
@@ -203,46 +206,35 @@ For the next round:
    section in both languages at 380px: the Arabic day names and subject pairs
    run longer than the English.
 
-**A postponed round.** On 15 October 2026 the school postponed the Semester
-One round, two days before it began and with no new dates, in a one-page
-bilingual letter sent to parents on WhatsApp. The section then takes a third
-shape, between a current round and no round. The subtitle ends "Postponed,
-new dates to follow". The lead gives the postponement, the school's reason
-and its stated hope, and says the schedule appears here once the new dates
-are issued. The standing facts (test time, school day, marks) sit in
-`exams.marks`. The day-by-day tables come out; the bell card and the device
-line stay. The hero button stays without `data-until`, so it shows until
-edited. A notice announces the postponement, the round's own notices are
-reworded to the past tense with `newUntil` the day before it, and a
-scheduled reminder is deleted unseen. The Arabic of every key that left the
-page is kept, merge-ready, in `docs/exams/i18n-ar-tables-2026-10.json`; the
-tables as they stood are in `git show ec85f5a:index.html`. When the school
-issues the new window: put the tables back with the new dates, taking the
-`exams.s.*`, heading and `subj.maths` entries from that file with `merge`
-and adding the new `exams.d.*` keys; reword `exams.sub` and `exams.lead`
-back to the window (`exams.marks` can stay or fold back in); give the hero
-button back `data-until` and `hidden`, set to the last test day; add a
-notice with the window in its title and give the postponement notice a
-`newUntil` of the day before it; then step 5. The decisions are in
-`docs/exams/LOG.md`, fifth pass.
+**A postponed round.** If the school postpones a round with no new dates,
+as it did the Semester One Mid-Term Tests on 15 October 2026, the section
+takes a third shape, between a current round and no round. The subtitle
+ends "Postponed, new dates to follow". The lead gives the postponement and
+the school's reason in the school's own words, and says the schedule
+appears here once new dates are issued. The day-by-day tables come out, and
+the Arabic of every key that leaves the page is kept, merge-ready, in
+`docs/exams/`, as `i18n-ar-tables-2026-10.json` was. The hero button stays
+without `data-until`, so it shows until edited. A notice announces the
+postponement, the round's own notices are reworded to the past tense with
+`newUntil` the day before it, and a scheduled reminder is deleted unseen.
+When new dates come: put the tables back with `merge`, reword the subtitle
+and lead back to the window, give the hero button back `data-until` and
+`hidden`, add a notice with the window in its title, give the postponement
+notice a `newUntil` of the day before it, then step 5.
 
-**A round beside a postponed one.** On 1 December 2026 the school issued the
-Quarter 2 quizzes, Sunday 6 to Thursday 17 December, while the Semester One
-Mid-Term Tests were still postponed. Nothing here said how to retire a
-postponed round, so it stays. The quizzes come first: `exams.sub` names
-them, then the `exams.q2.*` leads, a table for 9IG and 10IG and one for
-11AS and 12A2 Science, with Week 16 and Week 17 as group rows, a reminders
-card and the letters as document rows. The postponed round follows under
-its own heading, `exams.q1.h`, with `exams.lead`, `exams.marks`,
-`exams.lead2` and the bell card unchanged. The hero button names the
-quizzes and retires itself after 17 December. The notices are
-`2026-12-01-quizzes-q2` and a reminder, `2026-12-13-quizzes-week-17`,
-scheduled because the round outlasts the first notice's New window by two
-days. When the quizzes are over, take out the quiz leads, tables, reminders
-card and document rows (keep the library rows, which are a record), delete
-the orphaned Arabic the check names, and give `exams.sub` back to the
-postponed round or to the next one. The decisions are in
-`docs/exams/LOG.md`, sixth pass.
+**A dropped round.** If a postponed round will not be held, take it off the
+page rather than leave it pending. The Semester One Mid-Term Tests were
+dropped on 1 December 2026, at the user's decision: their heading and
+postponement paragraphs, the Zero Period bell card and the cross-reference
+under the timetable note came out, and the check named the 36 Arabic
+entries left without a key, which were deleted. Their three notices stay in
+the change log as history, reworded so that none reads as pending: past
+tense, no link to a section that no longer mentions them, and a `newUntil`
+so none can count as new. Their ids did not change. Say only what the
+school has said: the notices record the postponement and do not announce
+that the tests will not be held. `docs/exams/i18n-ar-tables-2026-10.json`
+is kept as a record of the tables' Arabic; nothing on the page uses it. The
+decisions are in `docs/exams/LOG.md`, seventh pass.
 
 Between rounds, once the window has passed, swap the round for the next one
 the parents' calendar names, taking each grade group's date from the calendar
@@ -250,10 +242,8 @@ separately, since Grades 11 and 12 sit their mock examinations a month before
 Grades 9 and 10 sit the Final Examination. The subtitle names the next round
 and its first date, the lead is one line saying the day-by-day schedule
 appears here once the school issues it, and the day-by-day tables come out.
-The device line and the bell card stay, since the `schedule.exams` line
-under the timetable note points to the bell. Do not announce a schedule
-nobody has committed to producing, and do not delete the section or its menu
-entry: `#exams` is a link parents keep.
+Do not announce a schedule nobody has committed to producing, and do not
+delete the section or its menu entry: `#exams` is a link parents keep.
 
 ## Recording a change
 
@@ -278,7 +268,7 @@ letters, digits and hyphens, conventionally the date and a word or two
 entirely, from the bell, the strip and the change log, until that day
 arrives; then it appears and counts as new for 14 days. Use it for a reminder
 inside a long round, written and published with the round itself: the
-Semester One Mid-Term Tests carry one dated 24 October. For anything else,
+Quarter 2 quizzes carry one dated 13 December. For anything else,
 date an entry the day you publish it and let the text carry the effective
 date ("takes effect on Sunday 20 September"); the id may still name the
 effective date, and only `date` drives the window. A mistyped year now hides

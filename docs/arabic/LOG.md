@@ -224,3 +224,9 @@ D1 to D12 are in the table at the top. D13 to D24 are in the timeline. The build
 - The grade labels 9IG, 10IG, 11AS and 12A2 stay in Latin letters, as the Head of Section asked; two or more are listed with digits as the rules say (الصفان 9IG و10IG). The 380px capture shows them in order in a right-to-left line, the phone numbers too, each inside `<span dir="ltr">`.
 - New terms, used here and proposed for the glossary in `docs/superpowers/specs/2026-09-30-arabic-language-design.md`, which this pass did not edit: quiz اختبار قصير, quizzes الاختبارات القصيرة, Week الأسبوع, sick leave note تقرير إجازة مرضية, MoE Arabic اللغة العربية لمنهج وزارة التعليم, and Sehhaty beside Sihati (تطبيق صحتي). The labels 9IG to 12A2 belong in its Latin-letters rule. Details and decisions in `docs/exams/LOG.md`, sixth pass.
 - `node tools/check.mjs` and `bash tools/render-check.sh` pass in both languages.
+
+## 1 December 2026: the Mid-Term Tests come off
+
+- At the owner's decision the postponed Semester One Mid-Term Tests came off the page. 36 dictionary entries went with their elements, `schedule.exams`, `exams.q1.h`, `exams.lead`, `exams.marks`, `exams.lead2`, `exams.bell.*`, `exams.th.period`, `exams.th.time`, `exams.l.*` and `exams.t.*`, each deleted after the check named it as an orphan. They are in `git show ddba297:index.html`.
+- The Arabic of three notices was rewritten and stamped: `2026-10-17-midterm-postponed`, `2026-10-10-midterm` and `2026-10-10-holiday`, now in the past tense with no link. Details in `docs/exams/LOG.md`, seventh pass.
+- `node tools/check.mjs` and `bash tools/render-check.sh` pass in both languages.
