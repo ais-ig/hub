@@ -1,6 +1,6 @@
 # Translation review · AIS Parent Hub
 
-419 strings · 0 missing Arabic
+465 strings · 0 missing Arabic
 
 Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 
@@ -54,7 +54,7 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | `hero.cd.min` | Min | دقيقة |
 | `hero.cd.sec` | Sec | ثانية |
 | `hero.cta.council` | Apply for Student Council | الترشح لمجلس الطلاب |
-| `hero.cta.exams` | Mid-Term Tests | اختبارات منتصف الفصل |
+| `hero.cta.exams` | Quarter 2 Quizzes | الاختبارات القصيرة للربع الثاني |
 | `hero.cta.timetables` | Class timetables | الجداول الدراسية |
 | `hero.cta.ask` | Ask a question | اطرحوا سؤالاً |
 
@@ -128,7 +128,36 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | Key | English | Arabic |
 |---|---|---|
 | `exams.title` | Tests and exams | الاختبارات |
-| `exams.sub` | Mid-Term Tests · Semester One · Grades 9 to 12 · Postponed, new dates to follow | اختبارات منتصف الفصل · الفصل الدراسي الأول · الصفوف من 9 إلى 12 · مؤجلة، وستُعلن المواعيد الجديدة لاحقاً |
+| `exams.sub` | Quarter 2 quizzes, Sunday 6 to Thursday 17 December 2026 | الاختبارات القصيرة للربع الثاني، من الأحد 6 إلى الخميس 17 ديسمبر 2026 |
+| `exams.q2.lead` | The Quarter 2 quizzes run in Weeks 16 and 17, from Sunday 6 to Thursday 17 December 2026. Every quiz is online on Schoology, from 4:00 to 5:00 PM unless the table below gives another time. The Quran quiz is held in each class’s regular Quran lesson during the same two weeks. | تُعقد الاختبارات القصيرة للربع الثاني في الأسبوعين 16 و17، من الأحد 6 إلى الخميس 17 ديسمبر 2026. وتُجرى جميعها عن بُعد عبر Schoology من 4:00 إلى 5:00 مساءً، ما لم يذكر الجدول أدناه وقتاً آخر. أما اختبار القرآن الكريم القصير فيُعقد في حصة القرآن الكريم المعتادة لكل فصل خلال الأسبوعين نفسيهما. |
+| `exams.q2.material` | What each quiz covers is on Schoology and in the weekly plans, and on the school’s Material Covered page. | تجدون ما يغطيه كل اختبار قصير على Schoology وفي الخطط الأسبوعية، وفي صفحة محتوى الاختبارات القصيرة التي نشرتها المدرسة. |
+| `exams.q2.g910.h` | 9IG and 10IG | الصفان 9IG و10IG |
+| `exams.th.day` | Day | اليوم |
+| `exams.q2.w16` | Week 16 | الأسبوع 16 |
+| `exams.d.1206` | Sunday 6 December | الأحد 6 ديسمبر |
+| `exams.d.1207` | Monday 7 December | الاثنين 7 ديسمبر |
+| `exams.d.1208` | Tuesday 8 December | الثلاثاء 8 ديسمبر |
+| `exams.d.1209` | Wednesday 9 December | الأربعاء 9 ديسمبر |
+| `exams.d.1210` | Thursday 10 December | الخميس 10 ديسمبر |
+| `exams.s.arabic910` | MoE Arabic, 4:00 – 5:00 PM, then Arabic or Accounting, 5:00 – 6:00 PM | اللغة العربية لمنهج وزارة التعليم (MoE Arabic)، من 4:00 إلى 5:00 مساءً، ثم اللغة العربية (Arabic) أو المحاسبة (Accounting)، من 5:00 إلى 6:00 مساءً |
+| `exams.q2.w17` | Week 17 | الأسبوع 17 |
+| `exams.d.1213` | Sunday 13 December | الأحد 13 ديسمبر |
+| `exams.d.1214` | Monday 14 December | الاثنين 14 ديسمبر |
+| `exams.d.1215` | Tuesday 15 December | الثلاثاء 15 ديسمبر |
+| `exams.d.1216` | Wednesday 16 December | الأربعاء 16 ديسمبر |
+| `exams.d.1217` | Thursday 17 December | الخميس 17 ديسمبر |
+| `exams.s.csict` | Computer Science or ICT | علوم الحاسب (Computer Science) أو تقنية المعلومات والاتصالات (ICT) |
+| `exams.q2.g1112.h` | 11AS and 12A2 Science | الصفان 11AS و12A2، المسار العلمي |
+| `exams.s.biocs` | Biology or Computer Science | الأحياء (Biology) أو علوم الحاسب (Computer Science) |
+| `exams.s.social` | Social Studies | الدراسات الاجتماعية (Social Studies) |
+| `exams.s.noquiz` | No quiz | لا يوجد اختبار قصير |
+| `exams.q2.rem.h` | During the quiz weeks | خلال أسبوعي الاختبارات القصيرة |
+| `exams.q2.rem.login` | Make sure your child logs in to Schoology on time, with a stable internet connection. | تأكدوا من أن ابنكم يسجّل الدخول إلى Schoology في الوقت المحدد، وأن اتصاله بالإنترنت مستقر. |
+| `exams.q2.rem.window` | Each quiz can be taken only within its time on its scheduled day. | لا يمكن أداء كل اختبار قصير إلا في وقته المحدد في اليوم المقرر له. |
+| `exams.q2.rem.missed` | A student who misses a quiz must provide a valid excuse, such as a Sehhaty sick leave note. | على الطالب الذي يتغيب عن اختبار قصير أن يقدّم عذراً مقبولاً، مثل تقرير إجازة مرضية من تطبيق صحتي. |
+| `exams.q2.rem.tech` | If your child has a technical problem during a quiz, call Mr. Abdul Salam Tawab on 051 124 3618, or Mr. Farhan Hussein, Head of School, on 054 987 4933. | إذا واجه ابنكم مشكلة تقنية أثناء الاختبار القصير، فاتصلوا بالأستاذ Abdul Salam Tawab على الرقم 051 124 3618، أو بمدير المدرسة الأستاذ Farhan Hussein على الرقم 054 987 4933. |
+| `exams.q2.docs.h` | The school’s letters, 1 December 2026 | رسائل المدرسة، 1 ديسمبر 2026 |
+| `exams.q1.h` | Semester One Mid-Term Tests: postponed | اختبارات منتصف الفصل الدراسي الأول: مؤجلة |
 | `exams.lead` | On 15 October 2026 the school postponed the Semester One Mid-Term Tests, which were due to start on Sunday 18 October. After the recent period of online learning, many students have not been able to revise as fully as they would like, and some still have their books at school. The school hopes to hold the tests the following week, but that depends on circumstances beyond its control, and no new dates have been confirmed. It will tell you as soon as it knows more, and the day-by-day schedule will appear here once the new dates are issued. | في 15 أكتوبر 2026 قررت إدارة المدرسة تأجيل اختبارات منتصف الفصل الدراسي الأول، التي كان من المقرر أن تبدأ يوم الأحد 18 أكتوبر. فبسبب الفترة الأخيرة من التعلم عن بُعد، لم يتمكن كثير من الطلاب من المراجعة بالقدر الذي يرغبون فيه، ولا تزال كتب بعضهم في المدرسة. وتأمل المدرسة أن تُعقد الاختبارات في الأسبوع الذي يليه، إلا أن ذلك يعتمد على ظروف خارجة عن إرادتها، ولم تُحدَّد مواعيد جديدة بعد. وستوافيكم المدرسة بالمستجدات فور توفر مزيد من المعلومات، وسيُنشر الجدول اليومي هنا فور صدور المواعيد الجديدة. |
 | `exams.marks` | On a test day the test is from 7:55 to 8:55 AM, after periods 1 and 2, so the school day still starts at 6:30 AM and ends at 1:05 PM as usual. Each test is worth 10 of the 20 marks for Quarter 1, as set out under How marks are built. | في يوم الاختبار يُجرى الاختبار من 7:55 إلى 8:55 صباحاً بعد الحصتين الأولى والثانية، ولذلك يبدأ اليوم الدراسي في 6:30 صباحاً وينتهي في 1:05 ظهراً كالمعتاد. وتُخصَّص لكل اختبار 10 درجات من أصل 20 درجة للربع الأول، كما هو مبيّن في طريقة احتساب الدرجات. |
 | `exams.lead2` | No phone, smartwatch or other electronic device is allowed in the test room. See Policies. | لا يُسمح بالجوال ولا بالساعة الذكية ولا بأي جهاز إلكتروني آخر في قاعة الاختبار. وللمزيد راجعوا قسم السياسات. |
@@ -164,46 +193,17 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | `exams.t.0930` | 9:30 – 10:05 AM | من 9:30 إلى 10:05 صباحاً |
 | `exams.t.1005` | 10:05 – 10:25 AM | من 10:05 إلى 10:25 صباحاً |
 
-## results
-
-| Key | English | Arabic |
-|---|---|---|
-| `results.title` | IGCSE results 2025/26 | نتائج IGCSE للعام الدراسي 2025/26 |
-| `results.sub` | 718 subject results from 192 candidates across 20 subjects, all boards combined | 718 نتيجة في 20 مادة، حققها 192 من الطلاب المتقدمين للاختبارات، لدى جميع هيئات الاختبارات مجتمعة |
-| `results.stat1` | of results at the top grades, 9, 8 or A* | من النتائج بأعلى التقديرات: 9 أو 8 أو A* |
-| `results.stat2` | at grades 9 to 7, or A* to A | بالتقديرات من 9 إلى 7، أو من A* إلى A |
-| `results.stat3` | at grades 9 to 4, or A* to C | بالتقديرات من 9 إلى 4، أو من A* إلى C |
-| `results.stat4` | subjects at 100% grades 9 to 4 | مواد كانت نتائجها 100% بالتقديرات من 9 إلى 4 |
-| `results.students` | Students 24 with five or more top grades, 11 with seven or more, and 3 with full marks in Edexcel IGCSE Mathematics. | الطلاب 24 طالباً نالوا أعلى التقديرات في خمس مواد أو أكثر، و11 طالباً في سبع مواد أو أكثر، و3 طلاب نالوا الدرجة الكاملة في مادة الرياضيات في Edexcel IGCSE. |
-
-## s2
-
-| Key | English | Arabic |
-|---|---|---|
-| `s2.title` | Two years, one programme | عامان وبرنامج واحد |
-| `s2.sub` | The big picture, from Grade 9 through to A-Level | الصورة الكاملة، من الصف التاسع حتى A-Level |
-| `s2.lead` | Grades 9 and 10 are not two separate years. They form a single continuous IGCSE programme, and the subjects chosen at the start of Grade 9 carry all the way through to the external examinations at the end of Grade 10. | الصفان 9 و10 ليسا عامين منفصلين، بل هما برنامج IGCSE واحد متصل، والمواد التي تُختار في بداية الصف 9 تستمر مع الطالب حتى الاختبارات الخارجية في نهاية الصف 10. |
-| `s2.step1.g` | Start · Grade 9 | البداية · الصف التاسع |
-| `s2.step1.h` | IGCSE begins | بداية برنامج IGCSE |
-| `s2.step1.p` | Subject options are selected and the two-year syllabus starts. | تُختار المواد ويبدأ المقرر الدراسي الممتد على عامين. |
-| `s2.step2.g` | Journey · Grade 10 | الرحلة · الصف العاشر |
-| `s2.step2.h` | The programme completes | اكتمال البرنامج |
-| `s2.step2.p` | Students sit their external IGCSE examinations, carrying the critical thinking, creativity and collaboration that matter beyond the exam hall. | يؤدي الطلاب اختبارات IGCSE الخارجية، ومعهم ما اكتسبوه من تفكير ناقد وإبداع وتعاون، وهي مهارات تتجاوز أهميتها قاعة الاختبار. |
-| `s2.step3.g` | Goal · Grades 11 and 12 | الهدف · الصفان 11 و12 |
-| `s2.step3.h` | A-Levels and beyond | A-Level وما بعده |
-| `s2.step3.p` | AS then A2, built directly on the IGCSE subjects taken, and recognised by universities worldwide. | AS ثم A2، وهما مبنيان مباشرة على مواد IGCSE التي درسها الطالب، ومعترف بهما لدى الجامعات حول العالم. |
-
 ## s3
 
 | Key | English | Arabic |
 |---|---|---|
+| `s3.th.subject` | Subject | المادة |
 | `s3.title` | Choosing subjects | اختيار المواد |
 | `s3.sub` | Compulsory subjects, the choices around them, and the forms | المواد الإلزامية، والاختيارات المتاحة معها، والنماذج |
 | `s3.lead` | Both grades take a set of compulsory subjects and then make choices around them. Select your son’s grade to see the tables that apply. | يدرس طلاب الصفين مجموعة من المواد الإلزامية، ثم يختارون مواد أخرى إلى جانبها. اختاروا صف ابنكم لعرض الجداول الخاصة به. |
 | `s3.short` | In short Everyone takes English, Mathematics, Biology, Chemistry, Physics and Business Studies. Choose Arabic or Accounting, Computer Science or ICT, and a Maths board, Cambridge or Edexcel. Grade 9 only: the optional Hifdh Programme. | باختصار يدرس الجميع اللغة الإنجليزية والرياضيات والأحياء والكيمياء والفيزياء ودراسات الأعمال. وتختارون بين اللغة العربية والمحاسبة، وبين علوم الحاسب وتقنية المعلومات والاتصالات، وتختارون هيئة اختبار الرياضيات: Cambridge أو Edexcel. للصف التاسع فقط: برنامج تحفيظ القرآن الكريم، وهو اختياري. |
 | `s3.tabs.label` | Grade | الصف |
 | `s3.compulsory` | Compulsory subjects | المواد الإلزامية |
-| `s3.th.subject` | Subject | المادة |
 | `s3.th.curriculum` | Curriculum | المنهج |
 | `s3.th.periods` | Periods | الحصص |
 | `s3.cur.moe` | MoE | وزارة التعليم |
@@ -255,16 +255,17 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 
 | Key | English | Arabic |
 |---|---|---|
-| `subj.arabic` | Arabic | اللغة العربية (Arabic) |
-| `subj.islamic` | Islamic Studies | الدراسات الإسلامية (Islamic Studies) |
-| `subj.quran` | Quran | القرآن الكريم (Quran) |
-| `subj.social` | Social Studies (KSAH) | الدراسات الاجتماعية (Social Studies, KSAH) |
-| `subj.pe` | PE | التربية البدنية (PE) |
-| `subj.english` | English | اللغة الإنجليزية (English) |
-| `subj.physics` | Physics | الفيزياء (Physics) |
-| `subj.chemistry` | Chemistry | الكيمياء (Chemistry) |
 | `subj.biology` | Biology | الأحياء (Biology) |
+| `subj.social` | Social Studies (KSAH) | الدراسات الاجتماعية (Social Studies, KSAH) |
+| `subj.islamic` | Islamic Studies | الدراسات الإسلامية (Islamic Studies) |
+| `subj.english` | English | اللغة الإنجليزية (English) |
+| `subj.chemistry` | Chemistry | الكيمياء (Chemistry) |
+| `subj.maths` | Mathematics | الرياضيات (Mathematics) |
+| `subj.physics` | Physics | الفيزياء (Physics) |
 | `subj.business` | Business Studies | دراسات الأعمال (Business Studies) |
+| `subj.arabic` | Arabic | اللغة العربية (Arabic) |
+| `subj.quran` | Quran | القرآن الكريم (Quran) |
+| `subj.pe` | PE | التربية البدنية (PE) |
 | `subj.accounting` | Accounting | المحاسبة (Accounting) |
 | `subj.cs` | Computer Science | علوم الحاسب (Computer Science) |
 | `subj.ict` | ICT | تقنية المعلومات والاتصالات (ICT) |
@@ -273,6 +274,13 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 
 | Key | English | Arabic |
 |---|---|---|
+| `doc.q2.g9.t` | 9IG quiz schedule | جدول الاختبارات القصيرة للصف 9IG |
+| `doc.q2.sb` | PDF, Quarter 2, 1 page | PDF، الربع الثاني، صفحة واحدة |
+| `doc.q2.g10.t` | 10IG quiz schedule | جدول الاختبارات القصيرة للصف 10IG |
+| `doc.q2.g11.t` | 11AS Science quiz schedule | جدول الاختبارات القصيرة للصف 11AS، المسار العلمي |
+| `doc.q2.g12.t` | 12A2 Science quiz schedule | جدول الاختبارات القصيرة للصف 12A2، المسار العلمي |
+| `doc.q2.all.t` | All quiz schedules in one file | جميع جداول الاختبارات القصيرة في ملف واحد |
+| `doc.q2.all.sb` | PDF, Quarter 2, every letter, 6 pages | PDF، الربع الثاني، جميع الرسائل، 6 صفحات |
 | `doc.head.options` | Options forms | نماذج اختيار المواد |
 | `doc.g9options.t` | Grade 9 IGCSE Options Form | نموذج اختيار مواد IGCSE للصف التاسع |
 | `doc.g10options.t` | Grade 10 IGCSE Options Form | نموذج اختيار مواد IGCSE للصف العاشر |
@@ -285,6 +293,9 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | `doc.timetables.sb` | PDF · boys campus · in effect from 27 September 2026 · 11 pages | PDF · مقر البنين · يُعمل بها اعتباراً من 27 سبتمبر 2026 · 11 صفحة |
 | `doc.daily.t` | Daily Schedule · Grades 9 to 12 | جدول اليوم الدراسي · الصفوف من 9 إلى 12 |
 | `doc.daily.sb` | PDF · the school day period by period, Homeroom to Salah · Summer | PDF · اليوم الدراسي حصةً حصة، من حصة الريادة إلى الصلاة · الدوام الصيفي |
+| `doc.head.quizzes` | Quarter 2 quizzes | الاختبارات القصيرة للربع الثاني |
+| `doc.q2.material.t` | Material covered in each quiz | محتوى كل اختبار قصير |
+| `doc.q2.material.sb` | The school’s page for the Quarter 2 quizzes | صفحة المدرسة الخاصة بالاختبارات القصيرة للربع الثاني |
 | `doc.head.meet` | Meet & Greet · 9 September 2026 | اللقاء التعريفي · 9 سبتمبر 2026 |
 | `doc.guide.t` | Meet & Greet Parent Guide · Boys campus | دليل أولياء الأمور للقاء التعريفي · مقر البنين |
 | `doc.guide.sb` | PDF · teachers by class, staff contacts · Grades 9 to 12 | PDF · المعلمون حسب الفصل، وبيانات التواصل مع منسوبي المدرسة · الصفوف من 9 إلى 12 |
@@ -309,6 +320,35 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | `doc.head.policies` | Policies | السياسات |
 | `doc.council.t` | Student Council Policy | سياسة مجلس الطلاب |
 | `doc.council.sb` | PDF · Grades 9 to 12 · boys campus · 3 pages | PDF · الصفوف من 9 إلى 12 · مقر البنين · 3 صفحات |
+
+## results
+
+| Key | English | Arabic |
+|---|---|---|
+| `results.title` | IGCSE results 2025/26 | نتائج IGCSE للعام الدراسي 2025/26 |
+| `results.sub` | 718 subject results from 192 candidates across 20 subjects, all boards combined | 718 نتيجة في 20 مادة، حققها 192 من الطلاب المتقدمين للاختبارات، لدى جميع هيئات الاختبارات مجتمعة |
+| `results.stat1` | of results at the top grades, 9, 8 or A* | من النتائج بأعلى التقديرات: 9 أو 8 أو A* |
+| `results.stat2` | at grades 9 to 7, or A* to A | بالتقديرات من 9 إلى 7، أو من A* إلى A |
+| `results.stat3` | at grades 9 to 4, or A* to C | بالتقديرات من 9 إلى 4، أو من A* إلى C |
+| `results.stat4` | subjects at 100% grades 9 to 4 | مواد كانت نتائجها 100% بالتقديرات من 9 إلى 4 |
+| `results.students` | Students 24 with five or more top grades, 11 with seven or more, and 3 with full marks in Edexcel IGCSE Mathematics. | الطلاب 24 طالباً نالوا أعلى التقديرات في خمس مواد أو أكثر، و11 طالباً في سبع مواد أو أكثر، و3 طلاب نالوا الدرجة الكاملة في مادة الرياضيات في Edexcel IGCSE. |
+
+## s2
+
+| Key | English | Arabic |
+|---|---|---|
+| `s2.title` | Two years, one programme | عامان وبرنامج واحد |
+| `s2.sub` | The big picture, from Grade 9 through to A-Level | الصورة الكاملة، من الصف التاسع حتى A-Level |
+| `s2.lead` | Grades 9 and 10 are not two separate years. They form a single continuous IGCSE programme, and the subjects chosen at the start of Grade 9 carry all the way through to the external examinations at the end of Grade 10. | الصفان 9 و10 ليسا عامين منفصلين، بل هما برنامج IGCSE واحد متصل، والمواد التي تُختار في بداية الصف 9 تستمر مع الطالب حتى الاختبارات الخارجية في نهاية الصف 10. |
+| `s2.step1.g` | Start · Grade 9 | البداية · الصف التاسع |
+| `s2.step1.h` | IGCSE begins | بداية برنامج IGCSE |
+| `s2.step1.p` | Subject options are selected and the two-year syllabus starts. | تُختار المواد ويبدأ المقرر الدراسي الممتد على عامين. |
+| `s2.step2.g` | Journey · Grade 10 | الرحلة · الصف العاشر |
+| `s2.step2.h` | The programme completes | اكتمال البرنامج |
+| `s2.step2.p` | Students sit their external IGCSE examinations, carrying the critical thinking, creativity and collaboration that matter beyond the exam hall. | يؤدي الطلاب اختبارات IGCSE الخارجية، ومعهم ما اكتسبوه من تفكير ناقد وإبداع وتعاون، وهي مهارات تتجاوز أهميتها قاعة الاختبار. |
+| `s2.step3.g` | Goal · Grades 11 and 12 | الهدف · الصفان 11 و12 |
+| `s2.step3.h` | A-Levels and beyond | A-Level وما بعده |
+| `s2.step3.p` | AS then A2, built directly on the IGCSE subjects taken, and recognised by universities worldwide. | AS ثم A2، وهما مبنيان مباشرة على مواد IGCSE التي درسها الطالب، ومعترف بهما لدى الجامعات حول العالم. |
 
 ## s4
 
@@ -509,6 +549,12 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 
 | Key | English | Arabic |
 |---|---|---|
+| `updates.2026-12-13-quizzes-week-17.title` | Quarter 2 quizzes, Week 17: Sunday 13 to Thursday 17 December | الاختبارات القصيرة للربع الثاني، الأسبوع 17: من الأحد 13 إلى الخميس 17 ديسمبر |
+| `updates.2026-12-13-quizzes-week-17.text` | Chemistry on Sunday 13, Mathematics on Monday 14 and Physics on Tuesday 15 December for 9IG, 10IG, 11AS and 12A2, then Business Studies on Wednesday 16 and Computer Science or ICT on Thursday 17 for 9IG and 10IG. Every quiz is online on Schoology, from 4:00 to 5:00 PM. | الكيمياء يوم الأحد 13، والرياضيات يوم الاثنين 14، والفيزياء يوم الثلاثاء 15 ديسمبر للصفوف 9IG و10IG و11AS و12A2، ثم دراسات الأعمال يوم الأربعاء 16، وعلوم الحاسب أو تقنية المعلومات والاتصالات يوم الخميس 17 للصفين 9IG و10IG. وتُجرى جميعها عن بُعد عبر Schoology من 4:00 إلى 5:00 مساءً. |
+| `updates.2026-12-13-quizzes-week-17.label` | See Tests and exams | عرض قسم الاختبارات |
+| `updates.2026-12-01-quizzes-q2.title` | Quarter 2 quizzes, Sunday 6 to Thursday 17 December | الاختبارات القصيرة للربع الثاني، من الأحد 6 إلى الخميس 17 ديسمبر |
+| `updates.2026-12-01-quizzes-q2.text` | Every quiz is online on Schoology, from 4:00 to 5:00 PM, with a second quiz from 5:00 to 6:00 PM for 9IG and 10IG on Thursday 10 December. Tests and exams has the day-by-day schedule for 9IG, 10IG, 11AS and 12A2, and the school’s letter for each. | تُجرى جميع الاختبارات القصيرة عن بُعد عبر Schoology من 4:00 إلى 5:00 مساءً، ويُضاف للصفين 9IG و10IG اختبار ثانٍ يوم الخميس 10 ديسمبر من 5:00 إلى 6:00 مساءً. وتجدون في قسم الاختبارات الجدول اليومي للصفوف 9IG و10IG و11AS و12A2، ورسالة المدرسة لكل منها. |
+| `updates.2026-12-01-quizzes-q2.label` | See Tests and exams | عرض قسم الاختبارات |
 | `updates.2026-10-17-midterm-postponed.title` | Mid-Term Tests postponed, new dates to follow | تأجيل اختبارات منتصف الفصل، وستُعلن المواعيد الجديدة لاحقاً |
 | `updates.2026-10-17-midterm-postponed.text` | On 15 October the school postponed the Semester One Mid-Term Tests, which were due to start on Sunday 18 October, because of the recent period of online learning. It hopes to hold them the following week, but no new dates have been confirmed yet. The school will tell you as soon as it knows more, and the new schedule will appear here. | في 15 أكتوبر قررت إدارة المدرسة تأجيل اختبارات منتصف الفصل الدراسي الأول، التي كان من المقرر أن تبدأ يوم الأحد 18 أكتوبر، بسبب الفترة الأخيرة من التعلم عن بُعد. وتأمل المدرسة أن تُعقد الاختبارات في الأسبوع الذي يليه، إلا أنه لم تُحدَّد مواعيد جديدة بعد. وستوافيكم المدرسة بالمستجدات فور توفر مزيد من المعلومات، وسيُنشر الجدول الجديد هنا. |
 | `updates.2026-10-17-midterm-postponed.label` | See Tests and exams | عرض قسم الاختبارات |

@@ -91,6 +91,9 @@ Nothing currently shows "Available soon". To announce a document before it exist
 |---|---|---|
 | `class-timetables-boys.pdf` | live | band, Class timetables, library |
 | `timetables/9a.pdf` to `timetables/12b.pdf` | live | Class timetables, one per class pill |
+| `quiz-schedule-q2-2026-27/grade-9.pdf`, `grade-10.pdf`, `grade-11-science.pdf`, `grade-12-science.pdf` | live | Tests and exams, library |
+| `quiz-schedule-q2-2026-27/all-grades.pdf` | live | Tests and exams, library |
+| `quiz-schedule-q2-2026-27/grade-11-arts.pdf`, `grade-12-arts.pdf` and the JPGs | hosted, not linked | nowhere: the Arts letters are girls only |
 | `meet-and-greet-parent-guide-boys-2026-27.pdf` | live | band, library |
 | `g9-igcse-options-2026-27.pdf` | live | band, Subject options, library |
 | `g10-igcse-options-2026-27.pdf` | live | band, Subject options, library |
@@ -104,7 +107,7 @@ Nothing currently shows "Available soon". To announce a document before it exist
 | `student-council-policy-boys-2026-27.pdf` | live | library |
 | `presentation-g9-g10.pdf` | live | band, library |
 
-External links, the school's own pages: the Grade 9 and 10 IG weekly plans and the Parent Assessment Guide on `ict001001.github.io`, reached through the school-wide Linktree `linktr.ee/rowad.curriculum2627`.
+External links, the school's own pages: the Grade 9 and 10 IG weekly plans and the Parent Assessment Guide on `ict001001.github.io`, reached through the school-wide Linktree `linktr.ee/rowad.curriculum2627`, and the Quarter 2 quiz material page, `ict001001.github.io/Material_Covered_2627/`, named in the quiz letters.
 
 **The parent guide** is pages 1 and 12 to 16 of the school's `AIS_Meet_and_Greet_Parent_Guide_Grades_7-12_Boys_09Sep2026.pdf`: the event map, the UK High School class lists for Grades 9 to 12, and the staff contacts. Regenerate it from the source with `pypdf` if the school reissues the guide.
 
@@ -222,6 +225,24 @@ button back `data-until` and `hidden`, set to the last test day; add a
 notice with the window in its title and give the postponement notice a
 `newUntil` of the day before it; then step 5. The decisions are in
 `docs/exams/LOG.md`, fifth pass.
+
+**A round beside a postponed one.** On 1 December 2026 the school issued the
+Quarter 2 quizzes, Sunday 6 to Thursday 17 December, while the Semester One
+Mid-Term Tests were still postponed. Nothing here said how to retire a
+postponed round, so it stays. The quizzes come first: `exams.sub` names
+them, then the `exams.q2.*` leads, a table for 9IG and 10IG and one for
+11AS and 12A2 Science, with Week 16 and Week 17 as group rows, a reminders
+card and the letters as document rows. The postponed round follows under
+its own heading, `exams.q1.h`, with `exams.lead`, `exams.marks`,
+`exams.lead2` and the bell card unchanged. The hero button names the
+quizzes and retires itself after 17 December. The notices are
+`2026-12-01-quizzes-q2` and a reminder, `2026-12-13-quizzes-week-17`,
+scheduled because the round outlasts the first notice's New window by two
+days. When the quizzes are over, take out the quiz leads, tables, reminders
+card and document rows (keep the library rows, which are a record), delete
+the orphaned Arabic the check names, and give `exams.sub` back to the
+postponed round or to the next one. The decisions are in
+`docs/exams/LOG.md`, sixth pass.
 
 Between rounds, once the window has passed, swap the round for the next one
 the parents' calendar names, taking each grade group's date from the calendar

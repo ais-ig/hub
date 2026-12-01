@@ -288,3 +288,70 @@ and اختبارات منتصف الفصل, and nothing wraps badly.
 3. **The notice date.** Dated 17 October. Change it to the push day if that
    is later.
 4. **The new window.** The recipe is README, "A postponed round".
+
+## Sixth pass, 1 December 2026: the Quarter 2 quizzes
+
+On 1 December 2026 the Head of Section, Mr. Farhan Hussein, issued the
+Quarter 2 quiz letters to parents, one per grade and stream, committed in
+587e7e6 as `assets/quiz-schedule-q2-2026-27/`. The quizzes run in Weeks 16
+and 17, Sunday 6 to Thursday 17 December 2026, all online on Schoology from
+4:00 to 5:00 PM, with a second quiz for 9IG and 10IG on Thursday 10 December,
+MoE Arabic from 4:00 to 5:00 PM then Arabic or Accounting from 5:00 to
+6:00 PM. Grades 11 and 12 Science finish on Tuesday 15 December. Quran is
+quizzed in each class's regular Quran lesson. The same day he asked for the
+grade labels 9IG, 10IG, 11AS and 12A2 in all the new content, in both
+languages, so parents can tell the streams apart. Work done on `main`,
+committed locally, nothing pushed.
+
+### What changed
+
+- `#exams` carries the quizzes first: `exams.sub` names them; two leads,
+  `exams.q2.lead` (window, Schoology, the time, Quran) and
+  `exams.q2.material` (Schoology, the weekly plans and the linked Material
+  Covered page); a table for 9IG and 10IG and one for 11AS and 12A2 Science;
+  a "During the quiz weeks" card; and the five letters as document rows.
+- The postponed Semester One round follows under a new heading,
+  `exams.q1.h`, "Semester One Mid-Term Tests: postponed". Its three
+  paragraphs and the bell card are unchanged in wording; the paragraphs
+  dropped the `lead` class so the quizzes read as the current item.
+- The hero button reads "Quarter 2 Quizzes" and retires itself after
+  Thursday 17 December at 11:59 PM.
+- Two notices: `2026-12-01-quizzes-q2` and `2026-12-13-quizzes-week-17`.
+- The library gained a "Quarter 2 quizzes" group: the five letters and the
+  Material Covered page.
+- Arabic for every new and changed string, merged and stamped;
+  `docs/arabic/translation-review.*` regenerated. The new terms are listed
+  in D38; the glossary itself was not edited in this pass.
+
+### Decisions made for you
+
+| # | Decision | Why | To reverse |
+|---|---|---|---|
+| D29 | The postponement stays, below the quizzes, under its own heading. | You asked to keep it unless CLAUDE.md or README clearly says how to retire it. README covers a postponed round's new window and the swap between rounds, not a new round arriving while one is still postponed. | Delete `exams.q1.h`, the three paragraphs and the bell card with their Arabic, and the `schedule.exams` line with them (D16). |
+| D30 | Grade labels 9IG, 10IG, 11AS and 12A2 in every new heading, link label and notice, in Latin letters inside the Arabic (الصفان 9IG و10IG). | The Head of Section's request of 1 December 2026; class names stay Latin by the Arabic rules. The section subtitle names no grade. | Edit the `exams.q2.g*.h`, `doc.q2.g*.t` keys and the two notices in both languages, then `stamp`. |
+| D31 | Two columns, day and subject, with Week 16 and Week 17 as group rows (`tr.grp`); the time is in the lead, and the one exception, Thursday 10 December for 9IG and 10IG, carries its two times in its cell. | D2's reasoning still holds at 380px; the week rows follow the letters' Week column. | Add a time column and key its cells. |
+| D32 | Subject names as the hub writes them for 9IG and 10IG: Social Studies (KSAH), Business Studies, and "or" for the letters' slash. For 11AS and 12A2, plain "Social Studies", since the hub names KSAH only for Grades 9 and 10. | D4, one name per subject across the page. | Edit `subj.*` use in the 9IG and 10IG table, or `exams.s.social`. |
+| D33 | 11AS and 12A2 have muted "No quiz" rows on Wednesday 16 and Thursday 17 December. | The window in the subtitle and notice runs to the 17th; the Semester One round did the same for 28 October. | Delete the two `tr.off` rows. |
+| D34 | The technical contact is the boys one only, Mr. Abdul Salam Tawab, 051 124 3618, and the boys Head of School, Mr. Farhan Hussein, 054 987 4933, in the hub's phone format. | The hub is boys campus only. | Edit `exams.q2.rem.tech` in both languages. |
+| D35 | The letters are document rows, in the section and in the library, each with `data-pdf-en`. The Arts letters are not linked. `all-grades.pdf` is linked as asked and described as "every letter, 6 pages", though it holds the two Arts letters too. | The in-section download pattern of Policies and Assessment; the library holds every document. | Delete the rows and their `doc.q2.*` keys. |
+| D36 | The hero button was relabelled "Quarter 2 Quizzes" with `data-until` 17 December. It replaces D24's undated "Mid-Term Tests" button; the postponed round has no button of its own. | README, "For the next round", step 2. | Put `Mid-Term Tests` back without `data-until` and `hidden`. |
+| D37 | Two notices, both with `newUntil` 17 December: the round, dated 1 December, and a Week 17 reminder scheduled for Sunday 13 December. | A notice dated 1 December is new until 15 December; the round ends on the 17th, and CLAUDE.md asks for a scheduled reminder when a round outlasts the window. | Delete `2026-12-13-quizzes-week-17`. |
+| D38 | New Arabic terms: quiz اختبار قصير, quizzes الاختبارات القصيرة, Week الأسبوع, sick leave note تقرير إجازة مرضية, MoE Arabic اللغة العربية لمنهج وزارة التعليم; Sehhaty is the Sihati of the glossary, تطبيق صحتي. They are proposed for the glossary in `docs/superpowers/specs/2026-09-30-arabic-language-design.md`, which this pass did not edit, with 9IG to 12A2 added to its Latin-letters rule. | The glossary had no term for a quiz. | Edit the strings, then `stamp`. |
+
+### Checks run
+
+`node tools/check.mjs` all passed, naming the scheduled reminder.
+`bash tools/render-check.sh` all passed in both languages, including the
+380px overflow check and the language round trip. The section was captured
+at a true 380px viewport in English and Arabic and looked at; two wraps were
+fixed with non-breaking spaces (the Thursday 10 time ranges and the phone
+numbers).
+
+### Open
+
+1. Whether the Semester One Mid-Term Tests are still to be held. The page
+   still says new dates will follow.
+2. The school's own Arabic for "quiz", if it has one, and adding the D38
+   terms to the glossary.
+3. Remove the quiz content after 17 December; see README, "A round beside a
+   postponed one".

@@ -53,6 +53,16 @@
      are split from the combined one by tools/split-timetable.sh; rerun it
      whenever the combined file is replaced.
 
+       assets/quiz-schedule-q2-2026-27/grade-9.pdf          LIVE  exams, library
+       assets/quiz-schedule-q2-2026-27/grade-10.pdf         LIVE  exams, library
+       assets/quiz-schedule-q2-2026-27/grade-11-science.pdf LIVE  exams, library
+       assets/quiz-schedule-q2-2026-27/grade-12-science.pdf LIVE  exams, library
+       assets/quiz-schedule-q2-2026-27/all-grades.pdf       LIVE  exams, library
+     The Quarter 2 quiz letters, issued 1 December 2026. The folder also
+     holds a JPG of each letter and the two Arts letters (grade-11-arts,
+     grade-12-arts), which are girls only: hosted for direct links, never
+     linked from this boys campus page.
+
        assets/meet-and-greet-parent-guide-boys-2026-27.pdf  LIVE  band, library
        assets/g9-igcse-options-2026-27.pdf                  LIVE  band, options, library
        assets/g10-igcse-options-2026-27.pdf                 LIVE  band, options, library
@@ -73,6 +83,7 @@
        https://ict001001.github.io/AIS_G9_IG/            Grade 9 IG weekly plans
        https://ict001001.github.io/AIS_G10_IG/           Grade 10 IG weekly plans
        https://ict001001.github.io/Assessment_Grades_IG/ Parent Assessment Guide
+       https://ict001001.github.io/Material_Covered_2627/ Quarter 2 quiz material
 
      The parent guide is pages 1 and 12 to 16 of the school's Grades 7 to 12
      Boys guide for 9 September 2026: the event map, the UK High School class
@@ -1401,14 +1412,16 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
          before that moment, Riyadh time, so it retires itself at the deadline.
          The Student Council button closed with applications, Wednesday
          16 September 2026 at 11:59 PM, and can be deleted at any edit. The
-         Mid-Term Tests button carries no data-until while the round is
-         postponed (school letter of 15 October 2026) and no new dates are
-         known, so it shows until edited; when the school issues the new
-         window, give it back data-until and hidden, set to the last test
-         day at 11:59 PM, so it retires itself again. -->
+         Tests and exams button names the current round. Since 1 December
+         2026 that is the Quarter 2 quizzes, so it retires itself after the
+         last quiz, Thursday 17 December 2026 at 11:59 PM. The postponed
+         Semester One Mid-Term Tests (school letter of 15 October 2026) stay
+         in the section below the quizzes with no button of their own; when
+         their new window is issued, the button names them again with that
+         window's last test day. -->
     <div class="ctas">
       <a class="btn gold" href="https://forms.gle/WNYxBGu17yEsBJTp9" target="_blank" rel="noopener" data-until="2026-09-16T23:59:00+03:00" hidden data-i18n="hero.cta.council">Apply for Student Council</a>
-      <a class="btn gold" href="#exams" data-i18n="hero.cta.exams">Mid-Term Tests</a>
+      <a class="btn gold" href="#exams" data-until="2026-12-17T23:59:00+03:00" hidden data-i18n="hero.cta.exams">Quarter 2 Quizzes</a>
       <a class="btn gold" href="#schedule" data-i18n="hero.cta.timetables">Class timetables</a>
       <a class="btn line" href="https://docs.google.com/forms/d/e/1FAIpQLSe5bU8ruZOil2hbbXmYcrQNrXJu1IDsOPLj1kQ1FtgIGw69Ow/viewform" target="_blank" rel="noopener" data-i18n="hero.cta.ask">Ask a question</a>
     </div>
@@ -1443,6 +1456,32 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
      typo in a title is safe. tools/check.mjs enforces all of this. -->
 <script type="application/json" id="updatesData">
 [
+  {
+    "id": "2026-12-13-quizzes-week-17",
+    "date": "2026-12-13",
+    "newUntil": "2026-12-17",
+    "title": "Quarter 2 quizzes, Week 17: Sunday 13 to Thursday 17 December",
+    "titleAr": "الاختبارات القصيرة للربع الثاني، الأسبوع 17: من الأحد 13 إلى الخميس 17 ديسمبر",
+    "text": "Chemistry on Sunday 13, Mathematics on Monday 14 and Physics on Tuesday 15 December for 9IG, 10IG, 11AS and 12A2, then Business Studies on Wednesday 16 and Computer Science or ICT on Thursday 17 for 9IG and 10IG. Every quiz is online on Schoology, from 4:00 to 5:00 PM.",
+    "textAr": "الكيمياء يوم الأحد 13، والرياضيات يوم الاثنين 14، والفيزياء يوم الثلاثاء 15 ديسمبر للصفوف 9IG و10IG و11AS و12A2، ثم دراسات الأعمال يوم الأربعاء 16، وعلوم الحاسب أو تقنية المعلومات والاتصالات يوم الخميس 17 للصفين 9IG و10IG. وتُجرى جميعها عن بُعد عبر Schoology من 4:00 إلى 5:00 مساءً.",
+    "href": "#exams",
+    "label": "See Tests and exams",
+    "labelAr": "عرض قسم الاختبارات",
+    "hAr": "76988a54"
+  },
+  {
+    "id": "2026-12-01-quizzes-q2",
+    "date": "2026-12-01",
+    "newUntil": "2026-12-17",
+    "title": "Quarter 2 quizzes, Sunday 6 to Thursday 17 December",
+    "titleAr": "الاختبارات القصيرة للربع الثاني، من الأحد 6 إلى الخميس 17 ديسمبر",
+    "text": "Every quiz is online on Schoology, from 4:00 to 5:00 PM, with a second quiz from 5:00 to 6:00 PM for 9IG and 10IG on Thursday 10 December. Tests and exams has the day-by-day schedule for 9IG, 10IG, 11AS and 12A2, and the school’s letter for each.",
+    "textAr": "تُجرى جميع الاختبارات القصيرة عن بُعد عبر Schoology من 4:00 إلى 5:00 مساءً، ويُضاف للصفين 9IG و10IG اختبار ثانٍ يوم الخميس 10 ديسمبر من 5:00 إلى 6:00 مساءً. وتجدون في قسم الاختبارات الجدول اليومي للصفوف 9IG و10IG و11AS و12A2، ورسالة المدرسة لكل منها.",
+    "href": "#exams",
+    "label": "See Tests and exams",
+    "labelAr": "عرض قسم الاختبارات",
+    "hAr": "7d936162"
+  },
   {
     "id": "2026-10-17-midterm-postponed",
     "date": "2026-10-17",
@@ -1742,7 +1781,18 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
 <!-- ============ TESTS AND EXAMS ============ -->
 <!-- The current round of tests or exams, swapped each round; between rounds
      it names the next one. See README, "Updating the exam schedule".
-     State since 17 October 2026: the Semester One Mid-Term Tests, Sunday 18
+     State since 1 December 2026: the Quarter 2 quizzes come first, Sunday 6
+     to Thursday 17 December 2026, online on Schoology from 4:00 to 5:00 PM.
+     Their source is the school's parent letters issued by the Head of
+     Section on 1 December 2026, one per grade and stream, in
+     assets/quiz-schedule-q2-2026-27/. The four boys letters (9IG, 10IG,
+     11AS Science, 12A2 Science) and all-grades.pdf are linked here and in
+     the library; the two Arts letters are girls only and stay hosted but
+     unlinked. The letters list both sections' technical support; this page
+     gives the boys contacts only. The grade labels 9IG, 10IG, 11AS and 12A2
+     are the Head of Section's. The postponed Semester One round follows
+     under its own heading, unchanged, with the bell card.
+     The postponed round, as it has stood since 17 October 2026: the Semester One Mid-Term Tests, Sunday 18
      to Wednesday 28 October, were postponed by the school on 15 October
      2026 ("Postponement of Mid-Semester Tests", the bilingual letter sent
      to parents on WhatsApp), with no new dates. The day-by-day tables came
@@ -1769,13 +1819,106 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
   <div class="in">
     <div class="st">
       <h2 data-i18n="exams.title">Tests and exams</h2>
-      <p data-i18n="exams.sub">Mid-Term Tests · Semester One · Grades 9 to 12 · Postponed, new dates to follow</p>
+      <p data-i18n="exams.sub">Quarter 2 quizzes, Sunday 6 to Thursday 17 December 2026</p>
       <div class="bar"></div>
     </div>
 
-    <p class="lead" data-i18n="exams.lead">On 15 October 2026 the school postponed the Semester One Mid-Term Tests, which were due to start on Sunday 18 October. After the recent period of online learning, many students have not been able to revise as fully as they would like, and some still have their books at school. The school hopes to hold the tests the following week, but that depends on circumstances beyond its control, and no new dates have been confirmed. It will tell you as soon as it knows more, and the day-by-day schedule will appear here once the new dates are issued.</p>
-    <p class="lead" data-i18n="exams.marks">On a test day the test is from 7:55 to 8:55 AM, after periods 1 and 2, so the school day still starts at 6:30 AM and ends at 1:05 PM as usual. Each test is worth 10 of the 20 marks for Quarter 1, as set out under <a href="#s4">How marks are built</a>.</p>
-    <p class="lead" data-i18n="exams.lead2">No phone, smartwatch or other electronic device is allowed in the test room. See <a href="#s7">Policies</a>.</p>
+    <p class="lead" data-i18n="exams.q2.lead">The Quarter 2 quizzes run in Weeks 16 and 17, from Sunday 6 to Thursday 17 December 2026. Every quiz is online on Schoology, from 4:00 to 5:00 PM unless the table below gives another time. The Quran quiz is held in each class’s regular Quran lesson during the same two weeks.</p>
+    <p class="lead" data-i18n="exams.q2.material">What each quiz covers is on Schoology and in the weekly plans, and on the school’s <a href="https://ict001001.github.io/Material_Covered_2627/" target="_blank" rel="noopener">Material Covered page</a>.</p>
+
+    <div class="card">
+      <h3 data-i18n="exams.q2.g910.h">9IG and 10IG</h3>
+      <div class="scroll">
+        <table class="data plain">
+          <thead>
+            <tr><th scope="col" data-i18n="exams.th.day">Day</th><th scope="col" data-i18n="s3.th.subject">Subject</th></tr>
+          </thead>
+          <tbody>
+            <tr class="grp"><td colspan="2" data-i18n="exams.q2.w16">Week 16</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1206">Sunday 6 December</td><td data-i18n="subj.biology">Biology</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1207">Monday 7 December</td><td data-i18n="subj.social">Social Studies (KSAH)</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1208">Tuesday 8 December</td><td data-i18n="subj.islamic">Islamic Studies</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1209">Wednesday 9 December</td><td data-i18n="subj.english">English</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1210">Thursday 10 December</td><td data-i18n="exams.s.arabic910">MoE Arabic, 4:00&nbsp;–&nbsp;5:00&nbsp;PM, then Arabic or Accounting, 5:00&nbsp;–&nbsp;6:00&nbsp;PM</td></tr>
+            <tr class="grp"><td colspan="2" data-i18n="exams.q2.w17">Week 17</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1213">Sunday 13 December</td><td data-i18n="subj.chemistry">Chemistry</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1214">Monday 14 December</td><td data-i18n="subj.maths">Mathematics</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1215">Tuesday 15 December</td><td data-i18n="subj.physics">Physics</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1216">Wednesday 16 December</td><td data-i18n="subj.business">Business Studies</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1217">Thursday 17 December</td><td data-i18n="exams.s.csict">Computer Science or ICT</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 data-i18n="exams.q2.g1112.h">11AS and 12A2 Science</h3>
+      <div class="scroll">
+        <table class="data plain">
+          <thead>
+            <tr><th scope="col" data-i18n="exams.th.day">Day</th><th scope="col" data-i18n="s3.th.subject">Subject</th></tr>
+          </thead>
+          <tbody>
+            <tr class="grp"><td colspan="2" data-i18n="exams.q2.w16">Week 16</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1206">Sunday 6 December</td><td data-i18n="exams.s.biocs">Biology or Computer Science</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1207">Monday 7 December</td><td data-i18n="exams.s.social">Social Studies</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1208">Tuesday 8 December</td><td data-i18n="subj.islamic">Islamic Studies</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1209">Wednesday 9 December</td><td data-i18n="subj.english">English</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1210">Thursday 10 December</td><td data-i18n="subj.arabic">Arabic</td></tr>
+            <tr class="grp"><td colspan="2" data-i18n="exams.q2.w17">Week 17</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1213">Sunday 13 December</td><td data-i18n="subj.chemistry">Chemistry</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1214">Monday 14 December</td><td data-i18n="subj.maths">Mathematics</td></tr>
+            <tr><td class="s" data-i18n="exams.d.1215">Tuesday 15 December</td><td data-i18n="subj.physics">Physics</td></tr>
+            <tr class="off"><td class="s" data-i18n="exams.d.1216">Wednesday 16 December</td><td data-i18n="exams.s.noquiz">No quiz</td></tr>
+            <tr class="off"><td class="s" data-i18n="exams.d.1217">Thursday 17 December</td><td data-i18n="exams.s.noquiz">No quiz</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <div class="card">
+      <h3 data-i18n="exams.q2.rem.h">During the quiz weeks</h3>
+      <ul class="ticks">
+        <li data-i18n="exams.q2.rem.login">Make sure your child logs in to Schoology on time, with a stable internet connection.</li>
+        <li data-i18n="exams.q2.rem.window">Each quiz can be taken only within its time on its scheduled day.</li>
+        <li data-i18n="exams.q2.rem.missed">A student who misses a quiz must provide a valid excuse, such as a Sehhaty sick leave note.</li>
+        <li data-i18n="exams.q2.rem.tech">If your child has a technical problem during a quiz, call Mr. Abdul Salam Tawab on <a href="tel:+966511243618">051&nbsp;124&nbsp;3618</a>, or Mr. Farhan Hussein, Head of School, on <a href="tel:+966549874933">054&nbsp;987&nbsp;4933</a>.</li>
+      </ul>
+    </div>
+
+    <h4 style="margin-top:20px" data-i18n="exams.q2.docs.h">The school’s letters, 1 December 2026</h4>
+    <div class="docs" style="margin-top:0">
+      <a class="doc" href="assets/quiz-schedule-q2-2026-27/grade-9.pdf" download data-pdf-en>
+        <span class="ic" aria-hidden="true">↓</span>
+        <span class="tx"><span class="tt" data-i18n="doc.q2.g9.t">9IG quiz schedule</span><span class="sb" data-i18n="doc.q2.sb">PDF, Quarter 2, 1 page</span></span>
+        <span class="ar" aria-hidden="true">→</span>
+      </a>
+      <a class="doc" href="assets/quiz-schedule-q2-2026-27/grade-10.pdf" download data-pdf-en>
+        <span class="ic" aria-hidden="true">↓</span>
+        <span class="tx"><span class="tt" data-i18n="doc.q2.g10.t">10IG quiz schedule</span><span class="sb" data-i18n="doc.q2.sb">PDF, Quarter 2, 1 page</span></span>
+        <span class="ar" aria-hidden="true">→</span>
+      </a>
+      <a class="doc" href="assets/quiz-schedule-q2-2026-27/grade-11-science.pdf" download data-pdf-en>
+        <span class="ic" aria-hidden="true">↓</span>
+        <span class="tx"><span class="tt" data-i18n="doc.q2.g11.t">11AS Science quiz schedule</span><span class="sb" data-i18n="doc.q2.sb">PDF, Quarter 2, 1 page</span></span>
+        <span class="ar" aria-hidden="true">→</span>
+      </a>
+      <a class="doc" href="assets/quiz-schedule-q2-2026-27/grade-12-science.pdf" download data-pdf-en>
+        <span class="ic" aria-hidden="true">↓</span>
+        <span class="tx"><span class="tt" data-i18n="doc.q2.g12.t">12A2 Science quiz schedule</span><span class="sb" data-i18n="doc.q2.sb">PDF, Quarter 2, 1 page</span></span>
+        <span class="ar" aria-hidden="true">→</span>
+      </a>
+      <a class="doc" href="assets/quiz-schedule-q2-2026-27/all-grades.pdf" download data-pdf-en>
+        <span class="ic" aria-hidden="true">↓</span>
+        <span class="tx"><span class="tt" data-i18n="doc.q2.all.t">All quiz schedules in one file</span><span class="sb" data-i18n="doc.q2.all.sb">PDF, Quarter 2, every letter, 6 pages</span></span>
+        <span class="ar" aria-hidden="true">→</span>
+      </a>
+    </div>
+
+    <h3 style="margin-top:28px" data-i18n="exams.q1.h">Semester One Mid-Term Tests: postponed</h3>
+    <p data-i18n="exams.lead">On 15 October 2026 the school postponed the Semester One Mid-Term Tests, which were due to start on Sunday 18 October. After the recent period of online learning, many students have not been able to revise as fully as they would like, and some still have their books at school. The school hopes to hold the tests the following week, but that depends on circumstances beyond its control, and no new dates have been confirmed. It will tell you as soon as it knows more, and the day-by-day schedule will appear here once the new dates are issued.</p>
+    <p data-i18n="exams.marks">On a test day the test is from 7:55 to 8:55 AM, after periods 1 and 2, so the school day still starts at 6:30 AM and ends at 1:05 PM as usual. Each test is worth 10 of the 20 marks for Quarter 1, as set out under <a href="#s4">How marks are built</a>.</p>
+    <p style="margin-bottom:16px" data-i18n="exams.lead2">No phone, smartwatch or other electronic device is allowed in the test room. See <a href="#s7">Policies</a>.</p>
 
     <div class="card">
       <h3 data-i18n="exams.bell.h">The school day on a test day</h3>
@@ -2390,6 +2533,40 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
       </a>
     </div>
 
+    <h4 data-i18n="doc.head.quizzes">Quarter 2 quizzes</h4>
+    <div class="docs" style="margin-top:0">
+      <a class="doc" href="assets/quiz-schedule-q2-2026-27/grade-9.pdf" download data-pdf-en>
+        <span class="ic" aria-hidden="true">↓</span>
+        <span class="tx"><span class="tt" data-i18n="doc.q2.g9.t">9IG quiz schedule</span><span class="sb" data-i18n="doc.q2.sb">PDF, Quarter 2, 1 page</span></span>
+        <span class="ar" aria-hidden="true">→</span>
+      </a>
+      <a class="doc" href="assets/quiz-schedule-q2-2026-27/grade-10.pdf" download data-pdf-en>
+        <span class="ic" aria-hidden="true">↓</span>
+        <span class="tx"><span class="tt" data-i18n="doc.q2.g10.t">10IG quiz schedule</span><span class="sb" data-i18n="doc.q2.sb">PDF, Quarter 2, 1 page</span></span>
+        <span class="ar" aria-hidden="true">→</span>
+      </a>
+      <a class="doc" href="assets/quiz-schedule-q2-2026-27/grade-11-science.pdf" download data-pdf-en>
+        <span class="ic" aria-hidden="true">↓</span>
+        <span class="tx"><span class="tt" data-i18n="doc.q2.g11.t">11AS Science quiz schedule</span><span class="sb" data-i18n="doc.q2.sb">PDF, Quarter 2, 1 page</span></span>
+        <span class="ar" aria-hidden="true">→</span>
+      </a>
+      <a class="doc" href="assets/quiz-schedule-q2-2026-27/grade-12-science.pdf" download data-pdf-en>
+        <span class="ic" aria-hidden="true">↓</span>
+        <span class="tx"><span class="tt" data-i18n="doc.q2.g12.t">12A2 Science quiz schedule</span><span class="sb" data-i18n="doc.q2.sb">PDF, Quarter 2, 1 page</span></span>
+        <span class="ar" aria-hidden="true">→</span>
+      </a>
+      <a class="doc" href="assets/quiz-schedule-q2-2026-27/all-grades.pdf" download data-pdf-en>
+        <span class="ic" aria-hidden="true">↓</span>
+        <span class="tx"><span class="tt" data-i18n="doc.q2.all.t">All quiz schedules in one file</span><span class="sb" data-i18n="doc.q2.all.sb">PDF, Quarter 2, every letter, 6 pages</span></span>
+        <span class="ar" aria-hidden="true">→</span>
+      </a>
+      <a class="doc" href="https://ict001001.github.io/Material_Covered_2627/" target="_blank" rel="noopener">
+        <span class="ic" aria-hidden="true">↗</span>
+        <span class="tx"><span class="tt" data-i18n="doc.q2.material.t">Material covered in each quiz</span><span class="sb" data-i18n="doc.q2.material.sb">The school’s page for the Quarter 2 quizzes</span></span>
+        <span class="ar" aria-hidden="true">→</span>
+      </a>
+    </div>
+
     <h4 data-i18n="doc.head.meet">Meet &amp; Greet · 9 September 2026</h4>
     <div class="docs" style="margin-top:0">
       <a class="doc" href="assets/meet-and-greet-parent-guide-boys-2026-27.pdf" download data-pdf-en>
@@ -2643,7 +2820,7 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
   "hero.cd.min": { "h": "7eb0cee8", "ar": "دقيقة" },
   "hero.cd.sec": { "h": "1da305d6", "ar": "ثانية" },
   "hero.cta.council": { "h": "fda6b975", "ar": "الترشح لمجلس الطلاب" },
-  "hero.cta.exams": { "h": "c93b6096", "ar": "اختبارات منتصف الفصل" },
+  "hero.cta.exams": { "h": "b96ffbaf", "ar": "الاختبارات القصيرة للربع الثاني" },
   "hero.cta.timetables": { "h": "04cb0762", "ar": "الجداول الدراسية" },
   "hero.cta.ask": { "h": "cf94bdf3", "ar": "اطرحوا سؤالاً" },
   "banner.days": { "h": "89f31e63", "ar": "📅 من الأحد إلى الخميس" },
@@ -2687,7 +2864,53 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
   "schedule.full": { "h": "0a3ee81d", "ar": "فتح الجدول الدراسي الكامل" },
   "schedule.stamp": { "h": "25499a93", "ar": "جميع الفصول، 11 صفحة · صدر في 22 سبتمبر 2026" },
   "exams.title": { "h": "77f40415", "ar": "الاختبارات" },
-  "exams.sub": { "h": "d30fbd5d", "ar": "اختبارات منتصف الفصل · الفصل الدراسي الأول · الصفوف من 9 إلى 12 · مؤجلة، وستُعلن المواعيد الجديدة لاحقاً" },
+  "exams.sub": { "h": "8bde17f6", "ar": "الاختبارات القصيرة للربع الثاني، من الأحد 6 إلى الخميس 17 ديسمبر 2026" },
+  "exams.q2.lead": { "h": "68b5b8a6", "ar": "تُعقد الاختبارات القصيرة للربع الثاني في الأسبوعين 16 و17، من الأحد 6 إلى الخميس 17 ديسمبر 2026. وتُجرى جميعها عن بُعد عبر Schoology من 4:00 إلى 5:00 مساءً، ما لم يذكر الجدول أدناه وقتاً آخر. أما اختبار القرآن الكريم القصير فيُعقد في حصة القرآن الكريم المعتادة لكل فصل خلال الأسبوعين نفسيهما." },
+  "exams.q2.material": { "h": "217f6529", "ar": "تجدون ما يغطيه كل اختبار قصير على Schoology وفي الخطط الأسبوعية، وفي <a href=\"https://ict001001.github.io/Material_Covered_2627/\" target=\"_blank\" rel=\"noopener\">صفحة محتوى الاختبارات القصيرة</a> التي نشرتها المدرسة." },
+  "exams.q2.g910.h": { "h": "5b87e822", "ar": "الصفان 9IG و10IG" },
+  "exams.th.day": { "h": "987b9ced", "ar": "اليوم" },
+  "s3.th.subject": { "h": "8d183dbd", "ar": "المادة" },
+  "exams.q2.w16": { "h": "867c826e", "ar": "الأسبوع 16" },
+  "exams.d.1206": { "h": "2e736c6c", "ar": "الأحد 6 ديسمبر" },
+  "subj.biology": { "h": "ffa48e0b", "ar": "الأحياء (Biology)" },
+  "exams.d.1207": { "h": "7d2b204d", "ar": "الاثنين 7 ديسمبر" },
+  "subj.social": { "h": "1a703618", "ar": "الدراسات الاجتماعية <span dir=\"ltr\">(Social Studies, KSAH)</span>" },
+  "exams.d.1208": { "h": "78144b87", "ar": "الثلاثاء 8 ديسمبر" },
+  "subj.islamic": { "h": "079ec1ed", "ar": "الدراسات الإسلامية <span dir=\"ltr\">(Islamic Studies)</span>" },
+  "exams.d.1209": { "h": "18c8938b", "ar": "الأربعاء 9 ديسمبر" },
+  "subj.english": { "h": "649df08a", "ar": "اللغة الإنجليزية (English)" },
+  "exams.d.1210": { "h": "124afcfd", "ar": "الخميس 10 ديسمبر" },
+  "exams.s.arabic910": { "h": "234a221e", "ar": "اللغة العربية لمنهج وزارة التعليم <span dir=\"ltr\">(MoE Arabic)</span>، من&nbsp;4:00&nbsp;إلى&nbsp;5:00&nbsp;مساءً، ثم اللغة العربية (Arabic) أو المحاسبة (Accounting)، من&nbsp;5:00&nbsp;إلى&nbsp;6:00&nbsp;مساءً" },
+  "exams.q2.w17": { "h": "43be5b6b", "ar": "الأسبوع 17" },
+  "exams.d.1213": { "h": "e95d67dd", "ar": "الأحد 13 ديسمبر" },
+  "subj.chemistry": { "h": "d0a3c82b", "ar": "الكيمياء (Chemistry)" },
+  "exams.d.1214": { "h": "786d6fda", "ar": "الاثنين 14 ديسمبر" },
+  "subj.maths": { "h": "77e774ba", "ar": "الرياضيات (Mathematics)" },
+  "exams.d.1215": { "h": "85727d71", "ar": "الثلاثاء 15 ديسمبر" },
+  "subj.physics": { "h": "96b61805", "ar": "الفيزياء (Physics)" },
+  "exams.d.1216": { "h": "d94901f6", "ar": "الأربعاء 16 ديسمبر" },
+  "subj.business": { "h": "16fa7706", "ar": "دراسات الأعمال <span dir=\"ltr\">(Business Studies)</span>" },
+  "exams.d.1217": { "h": "e97e99a7", "ar": "الخميس 17 ديسمبر" },
+  "exams.s.csict": { "h": "abcee75f", "ar": "علوم الحاسب <span dir=\"ltr\">(Computer Science)</span> أو تقنية المعلومات والاتصالات (ICT)" },
+  "exams.q2.g1112.h": { "h": "04d84dfb", "ar": "الصفان 11AS و12A2، المسار العلمي" },
+  "exams.s.biocs": { "h": "0984f71b", "ar": "الأحياء (Biology) أو علوم الحاسب <span dir=\"ltr\">(Computer Science)</span>" },
+  "exams.s.social": { "h": "8f1aae65", "ar": "الدراسات الاجتماعية <span dir=\"ltr\">(Social Studies)</span>" },
+  "subj.arabic": { "h": "af4f4762", "ar": "اللغة العربية (Arabic)" },
+  "exams.s.noquiz": { "h": "8c08b92d", "ar": "لا يوجد اختبار قصير" },
+  "exams.q2.rem.h": { "h": "5dbb47f0", "ar": "خلال أسبوعي الاختبارات القصيرة" },
+  "exams.q2.rem.login": { "h": "4b0f8e09", "ar": "تأكدوا من أن ابنكم يسجّل الدخول إلى Schoology في الوقت المحدد، وأن اتصاله بالإنترنت مستقر." },
+  "exams.q2.rem.window": { "h": "eaaeec48", "ar": "لا يمكن أداء كل اختبار قصير إلا في وقته المحدد في اليوم المقرر له." },
+  "exams.q2.rem.missed": { "h": "d71f43b8", "ar": "على الطالب الذي يتغيب عن اختبار قصير أن يقدّم عذراً مقبولاً، مثل تقرير إجازة مرضية من تطبيق صحتي." },
+  "exams.q2.rem.tech": { "h": "2750d7d4", "ar": "إذا واجه ابنكم مشكلة تقنية أثناء الاختبار القصير، فاتصلوا بالأستاذ <span dir=\"ltr\">Abdul Salam Tawab</span> على الرقم <a href=\"tel:+966511243618\"><span dir=\"ltr\">051&nbsp;124&nbsp;3618</span></a>، أو بمدير المدرسة الأستاذ <span dir=\"ltr\">Farhan Hussein</span> على الرقم <a href=\"tel:+966549874933\"><span dir=\"ltr\">054&nbsp;987&nbsp;4933</span></a>." },
+  "exams.q2.docs.h": { "h": "2266aa75", "ar": "رسائل المدرسة، 1 ديسمبر 2026" },
+  "doc.q2.g9.t": { "h": "e0d3a90c", "ar": "جدول الاختبارات القصيرة للصف 9IG" },
+  "doc.q2.sb": { "h": "26a78194", "ar": "PDF، الربع الثاني، صفحة واحدة" },
+  "doc.q2.g10.t": { "h": "2aaaf7c1", "ar": "جدول الاختبارات القصيرة للصف 10IG" },
+  "doc.q2.g11.t": { "h": "116c3ee3", "ar": "جدول الاختبارات القصيرة للصف 11AS، المسار العلمي" },
+  "doc.q2.g12.t": { "h": "7123fd6b", "ar": "جدول الاختبارات القصيرة للصف 12A2، المسار العلمي" },
+  "doc.q2.all.t": { "h": "72425314", "ar": "جميع جداول الاختبارات القصيرة في ملف واحد" },
+  "doc.q2.all.sb": { "h": "d8b08b23", "ar": "PDF، الربع الثاني، جميع الرسائل، 6 صفحات" },
+  "exams.q1.h": { "h": "346fd393", "ar": "اختبارات منتصف الفصل الدراسي الأول: مؤجلة" },
   "exams.lead": { "h": "4657fdf8", "ar": "في 15 أكتوبر 2026 قررت إدارة المدرسة تأجيل اختبارات منتصف الفصل الدراسي الأول، التي كان من المقرر أن تبدأ يوم الأحد 18 أكتوبر. فبسبب الفترة الأخيرة من التعلم عن بُعد، لم يتمكن كثير من الطلاب من المراجعة بالقدر الذي يرغبون فيه، ولا تزال كتب بعضهم في المدرسة. وتأمل المدرسة أن تُعقد الاختبارات في الأسبوع الذي يليه، إلا أن ذلك يعتمد على ظروف خارجة عن إرادتها، ولم تُحدَّد مواعيد جديدة بعد. وستوافيكم المدرسة بالمستجدات فور توفر مزيد من المعلومات، وسيُنشر الجدول اليومي هنا فور صدور المواعيد الجديدة." },
   "exams.marks": { "h": "ae1057dc", "ar": "في يوم الاختبار يُجرى الاختبار من 7:55 إلى 8:55 صباحاً بعد الحصتين الأولى والثانية، ولذلك يبدأ اليوم الدراسي في 6:30 صباحاً وينتهي في 1:05 ظهراً كالمعتاد. وتُخصَّص لكل اختبار 10 درجات من أصل 20 درجة للربع الأول، كما هو مبيّن في <a href=\"#s4\">طريقة احتساب الدرجات</a>." },
   "exams.lead2": { "h": "2dcf695f", "ar": "لا يُسمح بالجوال ولا بالساعة الذكية ولا بأي جهاز إلكتروني آخر في قاعة الاختبار. وللمزيد راجعوا قسم <a href=\"#s7\">السياسات</a>." },
@@ -2747,20 +2970,11 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
   "s3.short": { "h": "cbd7ba22", "ar": "<b>باختصار</b> يدرس الجميع اللغة الإنجليزية والرياضيات والأحياء والكيمياء والفيزياء ودراسات الأعمال. وتختارون بين اللغة العربية والمحاسبة، وبين علوم الحاسب وتقنية المعلومات والاتصالات، وتختارون هيئة اختبار الرياضيات: Cambridge أو Edexcel. للصف التاسع فقط: برنامج تحفيظ القرآن الكريم، وهو اختياري." },
   "s3.tabs.label": { "h": "aecc49c1", "ar": "الصف" },
   "s3.compulsory": { "h": "694a7f44", "ar": "المواد الإلزامية" },
-  "s3.th.subject": { "h": "8d183dbd", "ar": "المادة" },
   "s3.th.curriculum": { "h": "23364909", "ar": "المنهج" },
   "s3.th.periods": { "h": "d65472b0", "ar": "الحصص" },
-  "subj.arabic": { "h": "af4f4762", "ar": "اللغة العربية (Arabic)" },
   "s3.cur.moe": { "h": "b4c89cb5", "ar": "وزارة التعليم" },
-  "subj.islamic": { "h": "079ec1ed", "ar": "الدراسات الإسلامية <span dir=\"ltr\">(Islamic Studies)</span>" },
   "subj.quran": { "h": "f5df3972", "ar": "القرآن الكريم (Quran)" },
-  "subj.social": { "h": "1a703618", "ar": "الدراسات الاجتماعية <span dir=\"ltr\">(Social Studies, KSAH)</span>" },
   "subj.pe": { "h": "3ddbb551", "ar": "التربية البدنية (PE)" },
-  "subj.english": { "h": "649df08a", "ar": "اللغة الإنجليزية (English)" },
-  "subj.physics": { "h": "96b61805", "ar": "الفيزياء (Physics)" },
-  "subj.chemistry": { "h": "d0a3c82b", "ar": "الكيمياء (Chemistry)" },
-  "subj.biology": { "h": "ffa48e0b", "ar": "الأحياء (Biology)" },
-  "subj.business": { "h": "16fa7706", "ar": "دراسات الأعمال <span dir=\"ltr\">(Business Studies)</span>" },
   "s3.g9.compulsory.note": { "h": "9973c559", "ar": "عدد الحصص في الأسبوع. يدرس هذه المواد العشر كل طالب في الصف التاسع، ولا يمكن تغييرها." },
   "s3.optional": { "h": "b1583b5f", "ar": "المواد الاختيارية" },
   "s3.g9.optional.intro": { "h": "acf38fd5", "ar": "ثلاثة اختيارات، في كل منها مادتان تختارون إحداهما." },
@@ -2917,6 +3131,9 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
   "doc.timetables.sb": { "h": "fe8b6dfe", "ar": "PDF · مقر البنين · يُعمل بها اعتباراً من 27 سبتمبر 2026 · 11 صفحة" },
   "doc.daily.t": { "h": "1c6cf773", "ar": "جدول اليوم الدراسي · الصفوف من 9 إلى 12" },
   "doc.daily.sb": { "h": "e6a85026", "ar": "PDF · اليوم الدراسي حصةً حصة، من حصة الريادة إلى الصلاة · الدوام الصيفي" },
+  "doc.head.quizzes": { "h": "bad0b426", "ar": "الاختبارات القصيرة للربع الثاني" },
+  "doc.q2.material.t": { "h": "8bcb6973", "ar": "محتوى كل اختبار قصير" },
+  "doc.q2.material.sb": { "h": "02896799", "ar": "صفحة المدرسة الخاصة بالاختبارات القصيرة للربع الثاني" },
   "doc.head.meet": { "h": "5a00ecc7", "ar": "اللقاء التعريفي · 9 سبتمبر 2026" },
   "doc.guide.t": { "h": "080d0c9d", "ar": "دليل أولياء الأمور للقاء التعريفي · مقر البنين" },
   "doc.guide.sb": { "h": "967bc269", "ar": "PDF · المعلمون حسب الفصل، وبيانات التواصل مع منسوبي المدرسة · الصفوف من 9 إلى 12" },
