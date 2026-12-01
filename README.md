@@ -91,12 +91,14 @@ Nothing currently shows "Available soon". To announce a document before it exist
 |---|---|---|
 | `class-timetables-boys.pdf` | live | band, Class timetables, library |
 | `timetables/9a.pdf` to `timetables/12b.pdf` | live | Class timetables, one per class pill |
+| `daily-schedule-winter-2026-27.pdf` | live | band, library |
+| `daily-schedule-summer-2026-27.pdf` | hosted, not linked | nowhere until the Summer bell returns; kept at its path for old links |
 | `quiz-schedule-q2-2026-27/grade-9.pdf`, `grade-10.pdf`, `grade-11-science.pdf`, `grade-12-science.pdf` | live | Tests and exams, library |
 | `quiz-schedule-q2-2026-27/all-grades.pdf` | live | Tests and exams, library |
 | `quiz-schedule-q2-2026-27/grade-11-arts.pdf`, `grade-12-arts.pdf` and the JPGs | hosted, not linked | nowhere: the Arts letters are girls only |
 | `meet-and-greet-parent-guide-boys-2026-27.pdf` | live | band, library |
-| `g9-igcse-options-2026-27.pdf` | live | band, Subject options, library |
-| `g10-igcse-options-2026-27.pdf` | live | band, Subject options, library |
+| `g9-igcse-options-2026-27.pdf` | live | Subject options, library |
+| `g10-igcse-options-2026-27.pdf` | live | Subject options, library |
 | `g11-as-options-2026-27.pdf` | live | library |
 | `g12-a2-options-2026-27.pdf` | live | library |
 | `british-curriculum-pathway-booklet.pdf` | live | library |
@@ -119,7 +121,10 @@ The current timetable is always `assets/class-timetables-boys.pdf`. **That path
 never changes**, which is the whole point: parents keep the link.
 
 1. `cp assets/class-timetables-boys.pdf assets/archive/class-timetables-boys-<old generated date>.pdf`
-2. Copy the new aSc export over `assets/class-timetables-boys.pdf`
+2. Copy the new aSc export over `assets/class-timetables-boys.pdf`. If its
+   header prints period times that differ from the current Daily Schedule,
+   remove that row first, as was done to the 15 November 2026 export; see
+   CLAUDE.md, "Do not take period times from the aSc export"
 3. **Split it per class.** `bash tools/split-timetable.sh` rewrites the eleven
    one-page files in `assets/timetables/` (`9a.pdf` to `12b.pdf`) that the class
    pills open. It stops if the page count no longer matches its class list: if

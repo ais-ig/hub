@@ -1,6 +1,6 @@
 # Translation review · AIS Parent Hub
 
-426 strings · 0 missing Arabic
+430 strings · 0 missing Arabic
 
 Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 
@@ -53,7 +53,6 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | `hero.cd.hours` | Hours | ساعة |
 | `hero.cd.min` | Min | دقيقة |
 | `hero.cd.sec` | Sec | ثانية |
-| `hero.cta.council` | Apply for Student Council | الترشح لمجلس الطلاب |
 | `hero.cta.exams` | Quarter 2 Quizzes | الاختبارات القصيرة للربع الثاني |
 | `hero.cta.timetables` | Class timetables | الجداول الدراسية |
 | `hero.cta.ask` | Ask a question | اطرحوا سؤالاً |
@@ -63,7 +62,7 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | Key | English | Arabic |
 |---|---|---|
 | `banner.days` | 📅 Sunday to Thursday | 📅 من الأحد إلى الخميس |
-| `banner.hours` | ⏰ 6:30 AM – 1:05 PM | ⏰ من 6:30 صباحاً إلى 1:05 ظهراً |
+| `banner.hours` | ⏰ 6:45 AM – 1:20 PM | ⏰ من 6:45 صباحاً إلى 1:20 ظهراً |
 | `banner.place` | 📍 Boys campus · British Section | 📍 مقر البنين · القسم البريطاني |
 
 ## strip
@@ -79,15 +78,17 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | `start.title` | Start here | ابدأوا من هنا |
 | `start.sub` | Download or open in your browser · the full library is further down the page | حمّلوا الملفات أو افتحوها في المتصفح · قائمة المستندات الكاملة في أسفل الصفحة |
 | `start.timetables.t` | 🗓️ · Class Timetables | 🗓️ · الجداول الدراسية |
-| `start.timetables.d` | Grades 9 to 12, boys campus. In effect from Sunday 27 September 2026. | الصفوف من 9 إلى 12، مقر البنين. يُعمل بها اعتباراً من الأحد 27 سبتمبر 2026. |
+| `start.timetables.d` | Grades 9 to 12, boys campus. In effect from Sunday 15 November 2026. | الصفوف من 9 إلى 12، مقر البنين. يُعمل بها اعتباراً من الأحد 15 نوفمبر 2026. |
+| `start.daily.t` | ⏰ · Daily Schedule | ⏰ · جدول اليوم الدراسي |
+| `start.daily.d` | The Winter school day, period by period, Homeroom to Salah. Grades 9 to 12. | اليوم الدراسي في الدوام الشتوي حصةً حصة، من حصة الريادة إلى الصلاة. الصفوف من 9 إلى 12. |
+| `start.quiz.t` | ✏️ · Quarter 2 Quizzes | ✏️ · الاختبارات القصيرة للربع الثاني |
+| `start.quiz.d` | Sunday 6 to Thursday 17 December 2026, online on Schoology. The day-by-day schedule for each grade. | من الأحد 6 إلى الخميس 17 ديسمبر 2026، عن بُعد عبر Schoology. الجدول اليومي لكل صف. |
+| `start.quiz.cta` | See the schedule → | عرض الجدول ← |
 | `start.guide.t` | 🗺️ · Parent Guide · Boys campus | 🗺️ · دليل أولياء الأمور · مقر البنين |
 | `start.guide.d` | Your child’s teachers by class, and staff contacts for the British Section. Grades 9 to 12. Includes the map from the evening of 9 September 2026. | معلمو ابنكم بحسب الفصل، وبيانات التواصل مع منسوبي القسم البريطاني. الصفوف من 9 إلى 12. يتضمن خريطة اللقاء الذي أقيم مساء 9 سبتمبر 2026. |
 | `start.ask.t` | 💬 · Ask a question | 💬 · اطرحوا سؤالاً |
 | `start.ask.d` | Parents and students can send us a question about anything, any time through the year. | يمكن لأولياء الأمور والطلاب إرسال سؤال إلينا عن أي شيء، في أي وقت خلال العام. |
 | `start.ask.cta` | Open the form → | فتح النموذج ← |
-| `start.g9.t` | 📝 · Grade 9 IGCSE Options Form | 📝 · نموذج اختيار مواد IGCSE للصف التاسع |
-| `start.options.d` | Academic Year 2026-2027. Print, complete and sign. | العام الدراسي 2026/2027. اطبعوا النموذج واملؤوه ووقّعوه. |
-| `start.g10.t` | 📝 · Grade 10 IGCSE Options Form | 📝 · نموذج اختيار مواد IGCSE للصف العاشر |
 | `start.deck.t` | 📊 · Meet & Greet Presentation | 📊 · العرض التقديمي للقاء التعريفي |
 | `start.deck.d` | The slides from the evening of 9 September 2026, 31 pages. | شرائح العرض من اللقاء الذي أقيم مساء 9 سبتمبر 2026، 31 صفحة. |
 
@@ -106,8 +107,8 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | Key | English | Arabic |
 |---|---|---|
 | `schedule.title` | Class timetables | الجداول الدراسية |
-| `schedule.sub` | Grades 9 to 12 · boys campus · in effect from Sunday 27 September 2026 | الصفوف من 9 إلى 12 · مقر البنين · يُعمل بها اعتباراً من الأحد 27 سبتمبر 2026 |
-| `schedule.note` | The week runs Sunday to Thursday. Homeroom is at 6:30 AM, periods 1 to 8 run from 6:45 AM to 12:35 PM with break from 9:25 to 9:55, and Salah is from 12:35 to 1:05 PM. Tap your child’s class to open their timetable. | أسبوع الدراسة من الأحد إلى الخميس. حصة الريادة في 6:30 صباحاً، والحصص من 1 إلى 8 من 6:45 صباحاً إلى 12:35 ظهراً، وتتخللها الفسحة من 9:25 إلى 9:55 صباحاً، والصلاة من 12:35 إلى 1:05 ظهراً. اضغطوا على فصل ابنكم لفتح جدوله. |
+| `schedule.sub` | Grades 9 to 12 · boys campus · in effect from Sunday 15 November 2026 | الصفوف من 9 إلى 12 · مقر البنين · يُعمل بها اعتباراً من الأحد 15 نوفمبر 2026 |
+| `schedule.note` | The week runs Sunday to Thursday. On the Winter schedule, Homeroom is at 6:45 AM, periods 1 to 8 run from 7:00 AM to 12:50 PM with break from 9:40 to 10:10, and Salah is from 12:50 to 1:20 PM. Tap your child’s class to open their timetable. | أسبوع الدراسة من الأحد إلى الخميس. وفي الدوام الشتوي تكون حصة الريادة في 6:45 صباحاً، والحصص من 1 إلى 8 من 7:00 صباحاً إلى 12:50 ظهراً، وتتخللها الفسحة من 9:40 إلى 10:10 صباحاً، والصلاة من 12:50 إلى 1:20 ظهراً. اضغطوا على فصل ابنكم لفتح جدوله. |
 | `schedule.pill.9a` | Grade 9A class timetable | الجدول الدراسي للفصل 9A |
 | `schedule.pill.9b` | Grade 9B class timetable | الجدول الدراسي للفصل 9B |
 | `schedule.pill.9c` | Grade 9C class timetable | الجدول الدراسي للفصل 9C |
@@ -120,7 +121,7 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | `schedule.pill.12a` | Grade 12A class timetable | الجدول الدراسي للفصل 12A |
 | `schedule.pill.12b` | Grade 12B class timetable | الجدول الدراسي للفصل 12B |
 | `schedule.full` | Open the full timetable | فتح الجدول الدراسي الكامل |
-| `schedule.stamp` | All classes, 11 pages · issued 22 September 2026 | جميع الفصول، 11 صفحة · صدر في 22 سبتمبر 2026 |
+| `schedule.stamp` | All classes, 11 pages · issued 14 November 2026 | جميع الفصول، 11 صفحة · صدر في 14 نوفمبر 2026 |
 
 ## exams
 
@@ -254,9 +255,9 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | `doc.commitment.sb` | PDF · signed when a phone is collected | PDF · يُوقَّع عند استلام الجوال المحجوز |
 | `doc.head.timetables` | Timetables | الجداول الدراسية |
 | `doc.timetables.t` | Class Timetables · Grades 9 to 12 | الجداول الدراسية · الصفوف من 9 إلى 12 |
-| `doc.timetables.sb` | PDF · boys campus · in effect from 27 September 2026 · 11 pages | PDF · مقر البنين · يُعمل بها اعتباراً من 27 سبتمبر 2026 · 11 صفحة |
+| `doc.timetables.sb` | PDF · boys campus · in effect from 15 November 2026 · 11 pages | PDF · مقر البنين · يُعمل بها اعتباراً من 15 نوفمبر 2026 · 11 صفحة |
 | `doc.daily.t` | Daily Schedule · Grades 9 to 12 | جدول اليوم الدراسي · الصفوف من 9 إلى 12 |
-| `doc.daily.sb` | PDF · the school day period by period, Homeroom to Salah · Summer | PDF · اليوم الدراسي حصةً حصة، من حصة الريادة إلى الصلاة · الدوام الصيفي |
+| `doc.daily.sb` | PDF · the school day period by period, Homeroom to Salah · Winter | PDF · اليوم الدراسي حصةً حصة، من حصة الريادة إلى الصلاة · الدوام الشتوي |
 | `doc.head.quizzes` | Quarter 2 quizzes | الاختبارات القصيرة للربع الثاني |
 | `doc.q2.material.t` | Material covered in each quiz | محتوى كل اختبار قصير |
 | `doc.q2.material.sb` | The school’s page for the Quarter 2 quizzes | صفحة المدرسة الخاصة بالاختبارات القصيرة للربع الثاني |
@@ -516,6 +517,9 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | `updates.2026-12-13-quizzes-week-17.title` | Quarter 2 quizzes, Week 17: Sunday 13 to Thursday 17 December | الاختبارات القصيرة للربع الثاني، الأسبوع 17: من الأحد 13 إلى الخميس 17 ديسمبر |
 | `updates.2026-12-13-quizzes-week-17.text` | Chemistry on Sunday 13, Mathematics on Monday 14 and Physics on Tuesday 15 December for 9IG, 10IG, 11AS and 12A2, then Business Studies on Wednesday 16 and Computer Science or ICT on Thursday 17 for 9IG and 10IG. Every quiz is online on Schoology, from 4:00 to 5:00 PM. | الكيمياء يوم الأحد 13، والرياضيات يوم الاثنين 14، والفيزياء يوم الثلاثاء 15 ديسمبر للصفوف 9IG و10IG و11AS و12A2، ثم دراسات الأعمال يوم الأربعاء 16، وعلوم الحاسب أو تقنية المعلومات والاتصالات يوم الخميس 17 للصفين 9IG و10IG. وتُجرى جميعها عن بُعد عبر Schoology من 4:00 إلى 5:00 مساءً. |
 | `updates.2026-12-13-quizzes-week-17.label` | See Tests and exams | عرض قسم الاختبارات |
+| `updates.2026-12-01-winter-timetables.title` | Winter school day and revised class timetables | الدوام الشتوي والجداول الدراسية المعدّلة |
+| `updates.2026-12-01-winter-timetables.text` | The school day now follows the Winter schedule: Homeroom at 6:45 AM, periods 1 to 8 from 7:00 AM to 12:50 PM, break from 9:40 to 10:10 and Salah from 12:50 to 1:20 PM. The class timetables on this page are the current ones, in effect since Sunday 15 November. Tap your child’s class to open theirs. | يسير اليوم الدراسي الآن وفق الدوام الشتوي: حصة الريادة في 6:45 صباحاً، والحصص من 1 إلى 8 من 7:00 صباحاً إلى 12:50 ظهراً، والفسحة من 9:40 إلى 10:10 صباحاً، والصلاة من 12:50 إلى 1:20 ظهراً. والجداول الدراسية في هذه الصفحة هي الجداول الحالية، ويُعمل بها منذ الأحد 15 نوفمبر. اضغطوا على فصل ابنكم لفتح جدوله. |
+| `updates.2026-12-01-winter-timetables.label` | See the timetables | عرض الجداول الدراسية |
 | `updates.2026-12-01-quizzes-q2.title` | Quarter 2 quizzes, Sunday 6 to Thursday 17 December | الاختبارات القصيرة للربع الثاني، من الأحد 6 إلى الخميس 17 ديسمبر |
 | `updates.2026-12-01-quizzes-q2.text` | Every quiz is online on Schoology, from 4:00 to 5:00 PM, with a second quiz from 5:00 to 6:00 PM for 9IG and 10IG on Thursday 10 December. Tests and exams has the day-by-day schedule for 9IG, 10IG, 11AS and 12A2, and the school’s letter for each. | تُجرى جميع الاختبارات القصيرة عن بُعد عبر Schoology من 4:00 إلى 5:00 مساءً، ويُضاف للصفين 9IG و10IG اختبار ثانٍ يوم الخميس 10 ديسمبر من 5:00 إلى 6:00 مساءً. وتجدون في قسم الاختبارات الجدول اليومي للصفوف 9IG و10IG و11AS و12A2، ورسالة المدرسة لكل منها. |
 | `updates.2026-12-01-quizzes-q2.label` | See Tests and exams | عرض قسم الاختبارات |
@@ -534,7 +538,7 @@ Written by `node tools/i18n.mjs pairs`. Do not edit by hand.
 | `updates.2026-09-27-online-week.text` | On the Ministry of Education’s instructions, all lessons from Sunday 27 September to Thursday 1 October are delivered online through Zoom, following the usual class timetable. Periods 1 to 3 today run as normal too. The class links are posted in your son’s class folders on Schoology, and he signs in with his S number. If he cannot log in, email a.bakr@ais.sch.sa. | بناءً على توجيهات وزارة التعليم، تُقام جميع الحصص عن بُعد عبر Zoom من الأحد 27 سبتمبر إلى الخميس 1 أكتوبر، وفق الجدول الدراسي المعتاد. والحصص من 1 إلى 3 اليوم تُقام كالمعتاد أيضاً. روابط الحصص منشورة في مجلدات فصل ابنكم على Schoology، ويسجّل الدخول برقم S الخاص به. وإذا تعذّر عليه تسجيل الدخول، فراسلونا على a.bakr@ais.sch.sa. |
 | `updates.2026-09-27-online-week.label` | See the timetables | عرض الجداول الدراسية |
 | `updates.2026-09-27-timetables.title` | Revised class timetables | الجداول الدراسية المعدّلة |
-| `updates.2026-09-27-timetables.text` | The timetable for Grades 9 to 12 has been revised again and takes effect on Sunday 27 September. Tap your child’s class to open theirs. | عُدِّل الجدول الدراسي للصفوف من 9 إلى 12 مرة أخرى، ويبدأ العمل به يوم الأحد 27 سبتمبر. اضغطوا على فصل ابنكم لفتح جدوله. |
+| `updates.2026-09-27-timetables.text` | The timetable for Grades 9 to 12 was revised again and took effect on Sunday 27 September. It has since been revised, and the page always carries the current one. | عُدِّل الجدول الدراسي للصفوف من 9 إلى 12 مرة أخرى، وبدأ العمل به يوم الأحد 27 سبتمبر. وقد عُدِّل بعد ذلك، والصفحة تعرض دائماً الجدول الحالي. |
 | `updates.2026-09-27-timetables.label` | See the timetables | عرض الجداول الدراسية |
 | `updates.2026-09-20-timetables.title` | Revised class timetables | الجداول الدراسية المعدّلة |
 | `updates.2026-09-20-timetables.text` | The timetable for Grades 9 to 12 was revised and took effect on Sunday 20 September. It has since been revised again, and the page always carries the current one. | عُدِّل الجدول الدراسي للصفوف من 9 إلى 12 وبدأ العمل به يوم الأحد 20 سبتمبر. وقد عُدِّل مرة أخرى بعد ذلك، والصفحة تعرض دائماً الجدول الحالي. |

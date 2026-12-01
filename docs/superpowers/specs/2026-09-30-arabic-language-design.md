@@ -134,6 +134,7 @@ Translators and reviewers use these and nothing else for these terms.
 | Well-being | الراحة النفسية |
 | Early dismissal | الاستئذان |
 | Summer schedule | الدوام الصيفي |
+| Winter schedule | الدوام الشتوي |
 | Policies | السياسات |
 | Mobile phone, phones | الجوال، الجوالات (عبر الهاتف where it means a phone call) |
 | No Mobile Phone Policy | سياسة منع الجوال |

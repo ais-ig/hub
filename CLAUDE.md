@@ -80,9 +80,9 @@ The Arabic follows the same rules and a few of its own. The full list and the gl
 
 | Section | Source |
 |---|---|
-| Class timetables | The aSc export `IG Classes.pdf`, published as `assets/class-timetables-boys.pdf`. Boys campus, 11 pages, one per class in a fixed order. Revised several times a term; superseded copies go to `assets/archive/`. |
+| Class timetables | The aSc export, `IG Classes.pdf` until 8 November and `British Section Classes.pdf` since 15 November 2026, in the Head of Section's Drive under `Teaching and Learning/Timetables/<date>/`, published as `assets/class-timetables-boys.pdf`. Boys campus, 11 pages, one per class in a fixed order. Revised several times a term; superseded copies go to `assets/archive/`. The live copy is the 15 November export, with its row of online-bell times removed (see below). |
 | Tests and exams (`#exams`) | **The Quarter 2 quizzes**, Sunday 6 to Thursday 17 December 2026, online on Schoology, are the section's only content since 1 December 2026. Their source is the school's parent letters from the Head of Section, Mr. Farhan Hussein, issued on 1 December 2026, one per grade and stream, published in `assets/quiz-schedule-q2-2026-27/`, with `all-grades.pdf` holding all six; they give the rows, the times, the Quran line, the study material page (`ict001001.github.io/Material_Covered_2627/`, linked) and the reminders. The four boys letters and `all-grades.pdf` are linked from the section and the library. The two Arts letters are girls only: hosted for direct links, never linked from this page. The letters' technical support block lists both sections; the page gives the Boys Section contact, Mr. Abdul Salam Tawab, and the boys Head of School only. The grade labels 9IG, 10IG, 11AS and 12A2 are the Head of Section's, asked for on 1 December 2026 so parents can tell the streams apart; the Arabic keeps them in Latin letters. **Only material the school issued to parents or the Head of Section forwarded goes to parents**, at the user's decision on 10 October 2026: the Section's own student-facing sheets are not a source, since they were not shared with or reviewed by him. **The Semester One Mid-Term Tests**, Sunday 18 to Wednesday 28 October 2026, were the section's first round, from the two `Mid-Term Test Schedule` sheets sent to parents on 5 October 2026, the IT portal page `smartstudygrid.github.io/mid-term-2026/` and the bell sheet `Zero Period- Mid Term Tests.docx`. The school postponed them on 15 October 2026, in the bilingual letter "Postponement of Mid-Semester Tests", and they were never held. At the owner's decision on 1 December 2026 everything that presented them as pending came off the page: the postponement paragraphs, the Zero Period bell card and the cross-reference under the timetable note, with their Arabic. The last page that carried them is `git show ddba297:index.html`; the Arabic of their day-by-day tables is still in `docs/exams/i18n-ar-tables-2026-10.json`, as a record. Their three notices stay in the change log, reworded to the past tense with no link. See `docs/exams/LOG.md`, seventh pass. |
-| Period times | `Daily Schedule (Summer) – British Section`, Grades 9 to 12, 2026/27. This is the authority for the times in the banner and in the `#schedule` note, **not** the aSc export. Homeroom 6:30, periods 1 to 8 from 6:45 to 12:35, break 9:25 to 9:55, Salah 12:35 to 13:05. Note it is the **Summer** schedule; a Winter one will need these swapped. |
+| Period times | `Daily Schedule (Winter) – British Section`, Grades 9 to 12, 2026/27, since 1 December 2026, in the same Drive folder. This is the authority for the times in the banner and in the `#schedule` note, **not** the aSc export. Homeroom 6:45, periods 1 to 8 from 7:00 to 12:50, break 9:40 to 10:10, Salah 12:50 to 13:20. The Summer sheet before it ran Homeroom 6:30, periods 6:45 to 12:35, break 9:25 to 9:55, Salah 12:35 to 13:05. |
 | Results, pathway, support, activities, behaviour | `Parents Meet and Greet 2026-2027.pptx.pdf`, the final 31-page 2026/27 deck, published as `assets/presentation-g9-g10.pdf`. This is the primary source and supersedes the 2025 deck and the earlier "(AIS template)" drafts. The deck lists a Makkah Trip among first-semester activities; it came off the page on 11 October 2026 at the user's decision, so do not restore it from the deck. |
 | Homeroom mentors (`#mentors`) | `Homeroom Mentors 2026-2027.docx.pdf`, Mentorship Programme, British Section, issued 13 September 2026. Covers Grades 9 to 12, 11 classes, and supersedes slide 19 of the deck. Not published as a download. When it changes, add an `updatesData` entry linking `#mentors`. |
 | Gates, stall map, boys campus staff contacts | `AIS_Meet_and_Greet_Parent_Guide_Grades_7-12_Boys_09Sep2026.pdf`, the printed parent guide. Pages 1 and 12 to 16 are republished as `assets/meet-and-greet-parent-guide-boys-2026-27.pdf`. |
@@ -90,7 +90,7 @@ The Arabic follows the same rules and a few of its own. The full list and the gl
 | Syllabus pages | Not on the page. `~/Downloads/AIS_Syllabus_Links_2026-2027.xlsx` holds the board and code per subject, awaiting manual verification before any of it is linked. Its Notes tab is internal; never publish it. |
 | Assessment | Teachers' Guide, British Section, Assessment breakdown for 2026/2027, confirmed by slide 13 of the deck. **Not a parent-facing document, so it is a source only and is deliberately not linked as a download.** |
 | Policies | `assets/no-mobile-phone-policy.pdf`, plus the behaviour levels from the deck |
-| Student Council | `Student Council Policy (British Section, Boys) 2026-2027.docx.pdf`, Version 2.0, issued 13 September 2026, published as `assets/student-council-policy-boys-2026-27.pdf`. The hero button's `data-until` deadline and the open seats named in the `2026-09-13-student-council` update both come from it. Published with the student names in it, at the user's decision on 13 September 2026. |
+| Student Council | `Student Council Policy (British Section, Boys) 2026-2027.docx.pdf`, Version 2.0, issued 13 September 2026, published as `assets/student-council-policy-boys-2026-27.pdf`. The application deadline, 16 September 2026, and the open seats named in the `2026-09-13-student-council` update both come from it; the hero button that carried the deadline came off on 1 December 2026. Published with the student names in it, at the user's decision on 13 September 2026. |
 | Guides and links | The school-wide Linktree `linktr.ee/rowad.curriculum2627`, whose Grade 9 and 10 pages link the IG weekly plans, the Parent Assessment Guide and the Semester 1 parent letter. Only the British-track items are carried; the SAT and CCP items are American Section. |
 
 **When a source changes, the prose must change with it.** The agenda, the results figures, the subject tables, the assessment breakdown, the activity lists, the phone policy tiers and the contact cards are all duplicated from documents. Do not update one without the other.
@@ -109,21 +109,37 @@ The pills link to per-class files, not `#page=` fragments, since 13 September
 2026. Fragments were tested on real devices: they work on macOS and iPad and
 open page 1 on iPhone and Android. Do not reintroduce them.
 
-**The aSc export does not display period times.** Its header row shows only the
-period numbers 1 to 8 and BREAK. The times are present in the file's hidden text
-layer, so `pdftotext` will happily report them, and they are stale: a consistent
-15 minutes later than the Daily Schedule, with no Homeroom or Salah row. **Do not
-take period times from the aSc export.** Nothing a parent sees is wrong, because
-nothing a parent sees states a time, but anyone extracting text from that file
-will be misled, as happened on 13 September 2026.
+**Do not take period times from the aSc export.** Up to the 27 September
+export, its header row showed only the period numbers 1 to 8 and BREAK, and
+the times sat in the hidden text layer, stale by 15 minutes, as `pdftotext`
+showed on 13 September 2026. From the 8 November export (labelled ONLINE)
+the header prints times and a SALAT column, and the 15 November export (V8.0,
+generated 14 November) still prints that Online Learning bell of 20 October:
+break 9:00 to 9:15 after period 3, Salat 11:55 to 12:15 before period 8, end
+12:55. The school was back on campus on the Winter bell by then. On 1 December
+2026 the row of times was removed from the published copy with PyMuPDF
+redaction (text removed, lines kept), so the class files show period numbers
+only. The BREAK column still sits after period 3 and SALAT before period 8,
+which is the online layout; the Daily Schedule puts break after period 4 and
+Salah after period 8. Ask the timetabler for the next export on the Winter
+bell. If a new export again prints times that differ from the Daily
+Schedule, remove them the same way before publishing: words matching
+`^(\d{1,2}:\d{2}|-)$` in the header band, about y 95 to 113 on the 792 by
+612 page. If they match, publish it as issued.
 
-`Daily Schedule (Summer) - British Section`, published as
-`assets/daily-schedule-summer-2026-27.pdf`, is the only authority for times.
+The Daily Schedule is the only authority for times. Since 1 December 2026 the
+page carries `Daily Schedule (Winter) - British Section`, dated 31 October
+2026, published as `assets/daily-schedule-winter-2026-27.pdf`: Homeroom 6:45
+to 7:00, periods 1 to 8 from 7:00 to 12:50, break 9:40 to 10:10 after period
+4, Salah 12:50 to 13:20. The sheet states no start date and the page gives
+none. `assets/daily-schedule-summer-2026-27.pdf` stays at its path, unlinked,
+for old links and for the return to the Summer bell.
 
-**A Winter schedule exists and shifts everything earlier.** The 2025/26 Winter
-sheet ran Homeroom 06:15 and Salah 12:20 to 12:50. When the 2026/27 Winter
-schedule is issued, the banner, the `#schedule` note and this asset all change
-together.
+**The 2026/27 Winter bell runs later than the Summer one**, 15 minutes at the
+start and the end, unlike the 2025/26 Winter sheet, which ran earlier
+(Homeroom 06:15). When the bell changes back, the banner, the `#schedule`
+note, the library row, the Start here Daily Schedule card and their Arabic
+all change together, with one notice.
 
 **A fifth coupling was added on 10 October 2026, with Tests and exams.** The
 test window is stated in the section's subtitle and lead, in the hero
@@ -133,7 +149,9 @@ ends the 14-day New window early, never extends it. A round longer than the
 14-day New window carries a reminder notice scheduled with a later date; the
 Quarter 2 quizzes' is `2026-12-13-quizzes-week-17`, since the round outlasts
 its first notice's New window by two days. Since 1 December 2026 the hero
-button names the Quarter 2 quizzes and carries their last day, 17 December.
+button names the Quarter 2 quizzes and carries their last day, 17 December,
+and so does a Quarter 2 Quizzes card in the Start here band, which states
+the window and carries the same `data-until`.
 A round held in school hours on a special bell needs that bell on the page
 and a one-line cross-reference under the `#schedule` note, and the two go
 together. The Semester One Mid-Term Tests had both, on the school's Zero

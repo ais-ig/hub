@@ -47,11 +47,19 @@
 
        assets/class-timetables-boys.pdf                     LIVE  band, schedule, library
        assets/timetables/9a.pdf to 12b.pdf                  LIVE  schedule, one per class
-       assets/daily-schedule-summer-2026-27.pdf             LIVE  library
+       assets/daily-schedule-winter-2026-27.pdf             LIVE  band, library
+       assets/daily-schedule-summer-2026-27.pdf             HOSTED, not linked
      Superseded timetables are kept in assets/archive/, named by the aSc
      "Timetable generated" date printed on the file. The eleven class files
      are split from the combined one by tools/split-timetable.sh; rerun it
-     whenever the combined file is replaced.
+     whenever the combined file is replaced. The Summer daily schedule stays
+     at its path, unlinked, so old links still open it; relink it when the
+     school returns to the Summer bell.
+     The 15 November 2026 export (V8.0) prints the Online Learning bell of
+     20 October in its header row, which the school no longer keeps. That
+     row of times was removed from the published copy on 1 December 2026,
+     so the class files show period numbers only, as earlier exports did.
+     The times parents read are the Daily Schedule's, on this page.
 
        assets/quiz-schedule-q2-2026-27/grade-9.pdf          LIVE  exams, library
        assets/quiz-schedule-q2-2026-27/grade-10.pdf         LIVE  exams, library
@@ -64,8 +72,8 @@
      linked from this boys campus page.
 
        assets/meet-and-greet-parent-guide-boys-2026-27.pdf  LIVE  band, library
-       assets/g9-igcse-options-2026-27.pdf                  LIVE  band, options, library
-       assets/g10-igcse-options-2026-27.pdf                 LIVE  band, options, library
+       assets/g9-igcse-options-2026-27.pdf                  LIVE  options, library
+       assets/g10-igcse-options-2026-27.pdf                 LIVE  options, library
        assets/g11-as-options-2026-27.pdf                    LIVE  library
        assets/g12-a2-options-2026-27.pdf                    LIVE  library
        assets/british-curriculum-pathway-booklet.pdf        LIVE  library
@@ -570,6 +578,7 @@ a.mcard:hover { border-color: var(--gold); color: var(--navy-deep); }
 .mcard .t .ic { font-size: 22px; line-height: 1; flex: none; }
 .mcard p { margin: 2px 0 8px; font-size: 12px; color: #555; line-height: 1.5; }
 .mcard .cta { font-size: 12px; font-weight: 700; color: var(--gold); margin-top: auto; }
+.mcard[hidden] { display: none; }
 .mcard.soon { background: transparent; border-style: dashed; border-top-color: var(--border); }
 .mcard.soon .t { color: var(--muted); font-weight: 500; }
 .mcard.soon .cta {
@@ -1404,15 +1413,12 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
 
     <!-- A button with data-until starts hidden and is shown by script only
          before that moment, Riyadh time, so it retires itself at the deadline.
-         The Student Council button closed with applications, Wednesday
-         16 September 2026 at 11:59 PM, and can be deleted at any edit. The
-         Tests and exams button names the current round. Since 1 December
+         The Tests and exams button names the current round. Since 1 December
          2026 that is the Quarter 2 quizzes, so it retires itself after the
          last quiz, Thursday 17 December 2026 at 11:59 PM. Give the next
          round's button the same data-until and hidden, set to its last test
          day. -->
     <div class="ctas">
-      <a class="btn gold" href="https://forms.gle/WNYxBGu17yEsBJTp9" target="_blank" rel="noopener" data-until="2026-09-16T23:59:00+03:00" hidden data-i18n="hero.cta.council">Apply for Student Council</a>
       <a class="btn gold" href="#exams" data-until="2026-12-17T23:59:00+03:00" hidden data-i18n="hero.cta.exams">Quarter 2 Quizzes</a>
       <a class="btn gold" href="#schedule" data-i18n="hero.cta.timetables">Class timetables</a>
       <a class="btn line" href="https://docs.google.com/forms/d/e/1FAIpQLSe5bU8ruZOil2hbbXmYcrQNrXJu1IDsOPLj1kQ1FtgIGw69Ow/viewform" target="_blank" rel="noopener" data-i18n="hero.cta.ask">Ask a question</a>
@@ -1423,7 +1429,7 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
 <!-- ============ SCHOOL WEEK BANNER ============ -->
 <div class="banner">
   <span data-i18n="banner.days">📅 Sunday to Thursday</span>
-  <span data-i18n="banner.hours">⏰ 6:30 AM – 1:05 PM</span>
+  <span data-i18n="banner.hours">⏰ 6:45 AM – 1:20 PM</span>
   <span data-i18n="banner.place">📍 Boys campus · British Section</span>
 </div>
 
@@ -1460,6 +1466,18 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
     "label": "See Tests and exams",
     "labelAr": "عرض قسم الاختبارات",
     "hAr": "76988a54"
+  },
+  {
+    "id": "2026-12-01-winter-timetables",
+    "date": "2026-12-01",
+    "title": "Winter school day and revised class timetables",
+    "titleAr": "الدوام الشتوي والجداول الدراسية المعدّلة",
+    "text": "The school day now follows the Winter schedule: Homeroom at 6:45 AM, periods 1 to 8 from 7:00 AM to 12:50 PM, break from 9:40 to 10:10 and Salah from 12:50 to 1:20 PM. The class timetables on this page are the current ones, in effect since Sunday 15 November. Tap your child’s class to open theirs.",
+    "textAr": "يسير اليوم الدراسي الآن وفق الدوام الشتوي: حصة الريادة في 6:45 صباحاً، والحصص من 1 إلى 8 من 7:00 صباحاً إلى 12:50 ظهراً، والفسحة من 9:40 إلى 10:10 صباحاً، والصلاة من 12:50 إلى 1:20 ظهراً. والجداول الدراسية في هذه الصفحة هي الجداول الحالية، ويُعمل بها منذ الأحد 15 نوفمبر. اضغطوا على فصل ابنكم لفتح جدوله.",
+    "href": "#schedule",
+    "label": "See the timetables",
+    "labelAr": "عرض الجداول الدراسية",
+    "hAr": "5b43fe53"
   },
   {
     "id": "2026-12-01-quizzes-q2",
@@ -1541,14 +1559,15 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
   {
     "id": "2026-09-27-timetables",
     "date": "2026-09-26",
+    "newUntil": "2026-11-30",
     "title": "Revised class timetables",
     "titleAr": "الجداول الدراسية المعدّلة",
-    "text": "The timetable for Grades 9 to 12 has been revised again and takes effect on Sunday 27 September. Tap your child’s class to open theirs.",
-    "textAr": "عُدِّل الجدول الدراسي للصفوف من 9 إلى 12 مرة أخرى، ويبدأ العمل به يوم الأحد 27 سبتمبر. اضغطوا على فصل ابنكم لفتح جدوله.",
+    "text": "The timetable for Grades 9 to 12 was revised again and took effect on Sunday 27 September. It has since been revised, and the page always carries the current one.",
+    "textAr": "عُدِّل الجدول الدراسي للصفوف من 9 إلى 12 مرة أخرى، وبدأ العمل به يوم الأحد 27 سبتمبر. وقد عُدِّل بعد ذلك، والصفحة تعرض دائماً الجدول الحالي.",
     "href": "#schedule",
     "label": "See the timetables",
     "labelAr": "عرض الجداول الدراسية",
-    "hAr": "ac541b74"
+    "hAr": "836c30ae"
   },
   {
     "id": "2026-09-20-timetables",
@@ -1666,10 +1685,22 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
       <p class="sb" data-i18n="start.sub">Download or open in your browser · the full library is further down the page</p>
     </div>
     <div class="mgrid">
-      <a class="mcard" href="assets/class-timetables-boys.pdf?v=2026-09-27" download data-pdf-en>
+      <a class="mcard" href="assets/class-timetables-boys.pdf?v=2026-11-15" download data-pdf-en>
         <span class="t" data-i18n="start.timetables.t"><span class="ic" aria-hidden="true">🗓️</span>Class Timetables</span>
-        <p data-i18n="start.timetables.d">Grades 9 to 12, boys campus. In effect from Sunday 27 September 2026.</p>
+        <p data-i18n="start.timetables.d">Grades 9 to 12, boys campus. In effect from Sunday 15 November 2026.</p>
         <span class="cta" data-i18n="common.openpdf">Open PDF →</span>
+      </a>
+      <a class="mcard" href="assets/daily-schedule-winter-2026-27.pdf" download data-pdf-en>
+        <span class="t" data-i18n="start.daily.t"><span class="ic" aria-hidden="true">⏰</span>Daily Schedule</span>
+        <p data-i18n="start.daily.d">The Winter school day, period by period, Homeroom to Salah. Grades 9 to 12.</p>
+        <span class="cta" data-i18n="common.openpdf">Open PDF →</span>
+      </a>
+      <!-- Retires itself after the last quiz, like the hero button: keep its
+           data-until the same as the hero's. -->
+      <a class="mcard" href="#exams" data-until="2026-12-17T23:59:00+03:00" hidden>
+        <span class="t" data-i18n="start.quiz.t"><span class="ic" aria-hidden="true">✏️</span>Quarter 2 Quizzes</span>
+        <p data-i18n="start.quiz.d">Sunday 6 to Thursday 17 December 2026, online on Schoology. The day-by-day schedule for each grade.</p>
+        <span class="cta" data-i18n="start.quiz.cta">See the schedule →</span>
       </a>
       <a class="mcard" href="assets/meet-and-greet-parent-guide-boys-2026-27.pdf" download data-pdf-en>
         <span class="t" data-i18n="start.guide.t"><span class="ic" aria-hidden="true">🗺️</span>Parent Guide · Boys campus</span>
@@ -1680,16 +1711,6 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
         <span class="t" data-i18n="start.ask.t"><span class="ic" aria-hidden="true">💬</span>Ask a question</span>
         <p data-i18n="start.ask.d">Parents and students can send us a question about anything, any time through the year.</p>
         <span class="cta" data-i18n="start.ask.cta">Open the form →</span>
-      </a>
-      <a class="mcard" href="assets/g9-igcse-options-2026-27.pdf" download data-pdf-en>
-        <span class="t" data-i18n="start.g9.t"><span class="ic" aria-hidden="true">📝</span>Grade 9 IGCSE Options Form</span>
-        <p data-i18n="start.options.d">Academic Year 2026-2027. Print, complete and sign.</p>
-        <span class="cta" data-i18n="common.openpdf">Open PDF →</span>
-      </a>
-      <a class="mcard" href="assets/g10-igcse-options-2026-27.pdf" download data-pdf-en>
-        <span class="t" data-i18n="start.g10.t"><span class="ic" aria-hidden="true">📝</span>Grade 10 IGCSE Options Form</span>
-        <p data-i18n="start.options.d">Academic Year 2026-2027. Print, complete and sign.</p>
-        <span class="cta" data-i18n="common.openpdf">Open PDF →</span>
       </a>
       <a class="mcard" href="assets/presentation-g9-g10.pdf" download data-pdf-en>
         <span class="t" data-i18n="start.deck.t"><span class="ic" aria-hidden="true">📊</span>Meet &amp; Greet Presentation</span>
@@ -1713,50 +1734,50 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
   <div class="in">
     <div class="st">
       <h2 data-i18n="schedule.title">Class timetables</h2>
-      <p data-i18n="schedule.sub">Grades 9 to 12 · boys campus · in effect from Sunday 27 September 2026</p>
+      <p data-i18n="schedule.sub">Grades 9 to 12 · boys campus · in effect from Sunday 15 November 2026</p>
       <div class="bar"></div>
     </div>
 
-    <p class="tt-note" data-i18n="schedule.note">The week runs Sunday to Thursday. Homeroom is at 6:30 AM, periods 1 to 8 run from 6:45 AM to 12:35 PM with break from 9:25 to 9:55, and Salah is from 12:35 to 1:05 PM. Tap your child’s class to open their timetable.</p>
+    <p class="tt-note" data-i18n="schedule.note">The week runs Sunday to Thursday. On the Winter schedule, Homeroom is at 6:45 AM, periods 1 to 8 run from 7:00 AM to 12:50 PM with break from 9:40 to 10:10, and Salah is from 12:50 to 1:20 PM. Tap your child’s class to open their timetable.</p>
 
     <div class="tt-grp">
       <span class="lb" data-i18n="common.grade9">Grade 9</span>
       <div class="classlinks">
-        <a href="assets/timetables/9a.pdf?v=2026-09-27" aria-label="Grade 9A class timetable" data-i18n-attr="aria-label:schedule.pill.9a">9A</a>
-        <a href="assets/timetables/9b.pdf?v=2026-09-27" aria-label="Grade 9B class timetable" data-i18n-attr="aria-label:schedule.pill.9b">9B</a>
-        <a href="assets/timetables/9c.pdf?v=2026-09-27" aria-label="Grade 9C class timetable" data-i18n-attr="aria-label:schedule.pill.9c">9C</a>
-        <a href="assets/timetables/9d.pdf?v=2026-09-27" aria-label="Grade 9D class timetable" data-i18n-attr="aria-label:schedule.pill.9d">9D</a>
+        <a href="assets/timetables/9a.pdf?v=2026-11-15" aria-label="Grade 9A class timetable" data-i18n-attr="aria-label:schedule.pill.9a">9A</a>
+        <a href="assets/timetables/9b.pdf?v=2026-11-15" aria-label="Grade 9B class timetable" data-i18n-attr="aria-label:schedule.pill.9b">9B</a>
+        <a href="assets/timetables/9c.pdf?v=2026-11-15" aria-label="Grade 9C class timetable" data-i18n-attr="aria-label:schedule.pill.9c">9C</a>
+        <a href="assets/timetables/9d.pdf?v=2026-11-15" aria-label="Grade 9D class timetable" data-i18n-attr="aria-label:schedule.pill.9d">9D</a>
       </div>
     </div>
 
     <div class="tt-grp">
       <span class="lb" data-i18n="common.grade10">Grade 10</span>
       <div class="classlinks">
-        <a href="assets/timetables/10a.pdf?v=2026-09-27" aria-label="Grade 10A class timetable" data-i18n-attr="aria-label:schedule.pill.10a">10A</a>
-        <a href="assets/timetables/10b.pdf?v=2026-09-27" aria-label="Grade 10B class timetable" data-i18n-attr="aria-label:schedule.pill.10b">10B</a>
-        <a href="assets/timetables/10c.pdf?v=2026-09-27" aria-label="Grade 10C class timetable" data-i18n-attr="aria-label:schedule.pill.10c">10C</a>
+        <a href="assets/timetables/10a.pdf?v=2026-11-15" aria-label="Grade 10A class timetable" data-i18n-attr="aria-label:schedule.pill.10a">10A</a>
+        <a href="assets/timetables/10b.pdf?v=2026-11-15" aria-label="Grade 10B class timetable" data-i18n-attr="aria-label:schedule.pill.10b">10B</a>
+        <a href="assets/timetables/10c.pdf?v=2026-11-15" aria-label="Grade 10C class timetable" data-i18n-attr="aria-label:schedule.pill.10c">10C</a>
       </div>
     </div>
 
     <div class="tt-grp">
       <span class="lb" data-i18n="common.grade11">Grade 11</span>
       <div class="classlinks">
-        <a href="assets/timetables/11a.pdf?v=2026-09-27" aria-label="Grade 11A class timetable" data-i18n-attr="aria-label:schedule.pill.11a">11A</a>
-        <a href="assets/timetables/11b.pdf?v=2026-09-27" aria-label="Grade 11B class timetable" data-i18n-attr="aria-label:schedule.pill.11b">11B</a>
+        <a href="assets/timetables/11a.pdf?v=2026-11-15" aria-label="Grade 11A class timetable" data-i18n-attr="aria-label:schedule.pill.11a">11A</a>
+        <a href="assets/timetables/11b.pdf?v=2026-11-15" aria-label="Grade 11B class timetable" data-i18n-attr="aria-label:schedule.pill.11b">11B</a>
       </div>
     </div>
 
     <div class="tt-grp">
       <span class="lb" data-i18n="common.grade12">Grade 12</span>
       <div class="classlinks">
-        <a href="assets/timetables/12a.pdf?v=2026-09-27" aria-label="Grade 12A class timetable" data-i18n-attr="aria-label:schedule.pill.12a">12A</a>
-        <a href="assets/timetables/12b.pdf?v=2026-09-27" aria-label="Grade 12B class timetable" data-i18n-attr="aria-label:schedule.pill.12b">12B</a>
+        <a href="assets/timetables/12a.pdf?v=2026-11-15" aria-label="Grade 12A class timetable" data-i18n-attr="aria-label:schedule.pill.12a">12A</a>
+        <a href="assets/timetables/12b.pdf?v=2026-11-15" aria-label="Grade 12B class timetable" data-i18n-attr="aria-label:schedule.pill.12b">12B</a>
       </div>
     </div>
 
     <div class="tt-foot">
-      <a class="btn gold" href="assets/class-timetables-boys.pdf?v=2026-09-27" download data-i18n="schedule.full" data-pdf-en>Open the full timetable</a>
-      <p class="tt-stamp" data-i18n="schedule.stamp">All classes, 11 pages · issued 22 September 2026</p>
+      <a class="btn gold" href="assets/class-timetables-boys.pdf?v=2026-11-15" download data-i18n="schedule.full" data-pdf-en>Open the full timetable</a>
+      <p class="tt-stamp" data-i18n="schedule.stamp">All classes, 11 pages · issued 14 November 2026</p>
     </div>
   </div>
 </section>
@@ -1783,7 +1804,8 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
      are not a source: only material the school issued or the Head of
      Section forwarded goes to parents.
      The window, when there is one, is stated here, in the hero button's
-     data-until and in the notices' title and text: move them together. A
+     data-until, in the Start here quizzes card (its text and data-until)
+     and in the notices' title and text: move them together. A
      notice's newUntil only ends the 14-day New window early, so a round
      longer than that gets a reminder notice scheduled with a later date and
      held back until then, as 2026-12-13-quizzes-week-17 is. -->
@@ -2437,14 +2459,14 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
 
     <h4 data-i18n="doc.head.timetables">Timetables</h4>
     <div class="docs" style="margin-top:0">
-      <a class="doc" href="assets/class-timetables-boys.pdf?v=2026-09-27" download data-pdf-en>
+      <a class="doc" href="assets/class-timetables-boys.pdf?v=2026-11-15" download data-pdf-en>
         <span class="ic" aria-hidden="true">↓</span>
-        <span class="tx"><span class="tt" data-i18n="doc.timetables.t">Class Timetables · Grades 9 to 12</span><span class="sb" data-i18n="doc.timetables.sb">PDF · boys campus · in effect from 27 September 2026 · 11 pages</span></span>
+        <span class="tx"><span class="tt" data-i18n="doc.timetables.t">Class Timetables · Grades 9 to 12</span><span class="sb" data-i18n="doc.timetables.sb">PDF · boys campus · in effect from 15 November 2026 · 11 pages</span></span>
         <span class="ar" aria-hidden="true">→</span>
       </a>
-      <a class="doc" href="assets/daily-schedule-summer-2026-27.pdf" download data-pdf-en>
+      <a class="doc" href="assets/daily-schedule-winter-2026-27.pdf" download data-pdf-en>
         <span class="ic" aria-hidden="true">↓</span>
-        <span class="tx"><span class="tt" data-i18n="doc.daily.t">Daily Schedule · Grades 9 to 12</span><span class="sb" data-i18n="doc.daily.sb">PDF · the school day period by period, Homeroom to Salah · Summer</span></span>
+        <span class="tx"><span class="tt" data-i18n="doc.daily.t">Daily Schedule · Grades 9 to 12</span><span class="sb" data-i18n="doc.daily.sb">PDF · the school day period by period, Homeroom to Salah · Winter</span></span>
         <span class="ar" aria-hidden="true">→</span>
       </a>
     </div>
@@ -2735,32 +2757,33 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
   "hero.cd.hours": { "h": "9e25a34e", "ar": "ساعة" },
   "hero.cd.min": { "h": "7eb0cee8", "ar": "دقيقة" },
   "hero.cd.sec": { "h": "1da305d6", "ar": "ثانية" },
-  "hero.cta.council": { "h": "fda6b975", "ar": "الترشح لمجلس الطلاب" },
   "hero.cta.exams": { "h": "b96ffbaf", "ar": "الاختبارات القصيرة للربع الثاني" },
   "hero.cta.timetables": { "h": "04cb0762", "ar": "الجداول الدراسية" },
   "hero.cta.ask": { "h": "cf94bdf3", "ar": "اطرحوا سؤالاً" },
   "banner.days": { "h": "89f31e63", "ar": "📅 من الأحد إلى الخميس" },
-  "banner.hours": { "h": "25613764", "ar": "⏰ من 6:30 صباحاً إلى 1:05 ظهراً" },
+  "banner.hours": { "h": "59f75d9b", "ar": "⏰ من 6:45 صباحاً إلى 1:20 ظهراً" },
   "banner.place": { "h": "b4e48a2f", "ar": "📍 مقر البنين · القسم البريطاني" },
   "strip.mark": { "h": "c1ee860b", "ar": "تمييز كمقروء" },
   "start.title": { "h": "54acc280", "ar": "ابدأوا من هنا" },
   "start.sub": { "h": "9250d562", "ar": "حمّلوا الملفات أو افتحوها في المتصفح · قائمة المستندات الكاملة في أسفل الصفحة" },
   "start.timetables.t": { "h": "f4f22e3a", "ar": "<span class=\"ic\" aria-hidden=\"true\">🗓️</span>الجداول الدراسية" },
-  "start.timetables.d": { "h": "92b0a8ed", "ar": "الصفوف من 9 إلى 12، مقر البنين. يُعمل بها اعتباراً من الأحد 27 سبتمبر 2026." },
+  "start.timetables.d": { "h": "3deebe38", "ar": "الصفوف من 9 إلى 12، مقر البنين. يُعمل بها اعتباراً من الأحد 15 نوفمبر 2026." },
   "common.openpdf": { "h": "c66e2f49", "ar": "فتح الملف ←" },
+  "start.daily.t": { "h": "ad6b7f41", "ar": "<span class=\"ic\" aria-hidden=\"true\">⏰</span>جدول اليوم الدراسي" },
+  "start.daily.d": { "h": "ea3e32ca", "ar": "اليوم الدراسي في الدوام الشتوي حصةً حصة، من حصة الريادة إلى الصلاة. الصفوف من 9 إلى 12." },
+  "start.quiz.t": { "h": "526e726a", "ar": "<span class=\"ic\" aria-hidden=\"true\">✏️</span>الاختبارات القصيرة للربع الثاني" },
+  "start.quiz.d": { "h": "86c024ee", "ar": "من الأحد 6 إلى الخميس 17 ديسمبر 2026، عن بُعد عبر Schoology. الجدول اليومي لكل صف." },
+  "start.quiz.cta": { "h": "b1f4d4b8", "ar": "عرض الجدول ←" },
   "start.guide.t": { "h": "2e45028d", "ar": "<span class=\"ic\" aria-hidden=\"true\">🗺️</span>دليل أولياء الأمور · مقر البنين" },
   "start.guide.d": { "h": "445c4a39", "ar": "معلمو ابنكم بحسب الفصل، وبيانات التواصل مع منسوبي القسم البريطاني. الصفوف من 9 إلى 12. يتضمن خريطة اللقاء الذي أقيم مساء 9 سبتمبر 2026." },
   "start.ask.t": { "h": "c92b3bc9", "ar": "<span class=\"ic\" aria-hidden=\"true\">💬</span>اطرحوا سؤالاً" },
   "start.ask.d": { "h": "85290497", "ar": "يمكن لأولياء الأمور والطلاب إرسال سؤال إلينا عن أي شيء، في أي وقت خلال العام." },
   "start.ask.cta": { "h": "19eaf3ad", "ar": "فتح النموذج ←" },
-  "start.g9.t": { "h": "72a4629b", "ar": "<span class=\"ic\" aria-hidden=\"true\">📝</span>نموذج اختيار مواد IGCSE للصف التاسع" },
-  "start.options.d": { "h": "b15c8a65", "ar": "العام الدراسي <span dir=\"ltr\">2026/2027</span>. اطبعوا النموذج واملؤوه ووقّعوه." },
-  "start.g10.t": { "h": "b48ee4ac", "ar": "<span class=\"ic\" aria-hidden=\"true\">📝</span>نموذج اختيار مواد IGCSE للصف العاشر" },
   "start.deck.t": { "h": "e1b9b809", "ar": "<span class=\"ic\" aria-hidden=\"true\">📊</span>العرض التقديمي للقاء التعريفي" },
   "start.deck.d": { "h": "3791d1be", "ar": "شرائح العرض من اللقاء الذي أقيم مساء 9 سبتمبر 2026، 31 صفحة." },
   "schedule.title": { "h": "04cb0762", "ar": "الجداول الدراسية" },
-  "schedule.sub": { "h": "a05f539d", "ar": "الصفوف من 9 إلى 12 · مقر البنين · يُعمل بها اعتباراً من الأحد 27 سبتمبر 2026" },
-  "schedule.note": { "h": "8e9b7ffc", "ar": "أسبوع الدراسة من الأحد إلى الخميس. حصة الريادة في 6:30 صباحاً، والحصص من 1 إلى 8 من 6:45 صباحاً إلى 12:35 ظهراً، وتتخللها الفسحة من 9:25 إلى 9:55 صباحاً، والصلاة من 12:35 إلى 1:05 ظهراً. اضغطوا على فصل ابنكم لفتح جدوله." },
+  "schedule.sub": { "h": "65b5f4fc", "ar": "الصفوف من 9 إلى 12 · مقر البنين · يُعمل بها اعتباراً من الأحد 15 نوفمبر 2026" },
+  "schedule.note": { "h": "30b59a59", "ar": "أسبوع الدراسة من الأحد إلى الخميس. وفي الدوام الشتوي تكون حصة الريادة في 6:45 صباحاً، والحصص من 1 إلى 8 من 7:00 صباحاً إلى 12:50 ظهراً، وتتخللها الفسحة من 9:40 إلى 10:10 صباحاً، والصلاة من 12:50 إلى 1:20 ظهراً. اضغطوا على فصل ابنكم لفتح جدوله." },
   "common.grade9": { "h": "5059f121", "ar": "الصف التاسع" },
   "schedule.pill.9a": { "h": "fa64e5d4", "ar": "الجدول الدراسي للفصل 9A" },
   "schedule.pill.9b": { "h": "a6ee5bd2", "ar": "الجدول الدراسي للفصل 9B" },
@@ -2777,7 +2800,7 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
   "schedule.pill.12a": { "h": "ae9c7fa7", "ar": "الجدول الدراسي للفصل 12A" },
   "schedule.pill.12b": { "h": "1fd8d10a", "ar": "الجدول الدراسي للفصل 12B" },
   "schedule.full": { "h": "0a3ee81d", "ar": "فتح الجدول الدراسي الكامل" },
-  "schedule.stamp": { "h": "25499a93", "ar": "جميع الفصول، 11 صفحة · صدر في 22 سبتمبر 2026" },
+  "schedule.stamp": { "h": "9eb32b4b", "ar": "جميع الفصول، 11 صفحة · صدر في 14 نوفمبر 2026" },
   "exams.title": { "h": "77f40415", "ar": "الاختبارات" },
   "exams.sub": { "h": "8bde17f6", "ar": "الاختبارات القصيرة للربع الثاني، من الأحد 6 إلى الخميس 17 ديسمبر 2026" },
   "exams.q2.lead": { "h": "68b5b8a6", "ar": "تُعقد الاختبارات القصيرة للربع الثاني في الأسبوعين 16 و17، من الأحد 6 إلى الخميس 17 ديسمبر 2026. وتُجرى جميعها عن بُعد عبر Schoology من 4:00 إلى 5:00 مساءً، ما لم يذكر الجدول أدناه وقتاً آخر. أما اختبار القرآن الكريم القصير فيُعقد في حصة القرآن الكريم المعتادة لكل فصل خلال الأسبوعين نفسيهما." },
@@ -3008,9 +3031,9 @@ html[lang="ar"] a[data-pdf-en]:not(.mcard):not(.doc)::after {
   "s8.sub": { "h": "3f44e6c2", "ar": "جميع مستندات القسم البريطاني وروابطه مجموعة هنا، ويُضاف إليها المزيد على مدار العام." },
   "doc.head.timetables": { "h": "1fe2dea0", "ar": "الجداول الدراسية" },
   "doc.timetables.t": { "h": "5360330d", "ar": "الجداول الدراسية · الصفوف من 9 إلى 12" },
-  "doc.timetables.sb": { "h": "fe8b6dfe", "ar": "PDF · مقر البنين · يُعمل بها اعتباراً من 27 سبتمبر 2026 · 11 صفحة" },
+  "doc.timetables.sb": { "h": "d9cbdf6a", "ar": "PDF · مقر البنين · يُعمل بها اعتباراً من 15 نوفمبر 2026 · 11 صفحة" },
   "doc.daily.t": { "h": "1c6cf773", "ar": "جدول اليوم الدراسي · الصفوف من 9 إلى 12" },
-  "doc.daily.sb": { "h": "e6a85026", "ar": "PDF · اليوم الدراسي حصةً حصة، من حصة الريادة إلى الصلاة · الدوام الصيفي" },
+  "doc.daily.sb": { "h": "42dbe279", "ar": "PDF · اليوم الدراسي حصةً حصة، من حصة الريادة إلى الصلاة · الدوام الشتوي" },
   "doc.head.quizzes": { "h": "bad0b426", "ar": "الاختبارات القصيرة للربع الثاني" },
   "doc.q2.material.t": { "h": "8bcb6973", "ar": "محتوى كل اختبار قصير" },
   "doc.q2.material.sb": { "h": "02896799", "ar": "صفحة المدرسة الخاصة بالاختبارات القصيرة للربع الثاني" },
